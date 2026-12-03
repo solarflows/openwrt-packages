@@ -28,6 +28,30 @@
           "mosdns"
         ]
       },
+      "openwrt-passwall-packages": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
+        "branch": null,
+        "commit": "f28b775478a55e041d4316f9298707988fdfe6d7",
+        "dirs": [
+          "chinadns-ng",
+          "dns2socks",
+          "geoview",
+          "hysteria",
+          "ipt2socks",
+          "microsocks",
+          "naiveproxy",
+          "shadow-tls",
+          "shadowsocks-rust",
+          "shadowsocksr-libev",
+          "simple-obfs",
+          "sing-box",
+          "tcping",
+          "v2ray-geodata",
+          "v2ray-plugin",
+          "xray-core",
+          "xray-plugin"
+        ]
+      },
       "luci-app-passwall": {
         "repo": "https://github.com/solarflows/openwrt-passwall",
         "branch": "custom",
@@ -42,6 +66,15 @@
         "commit": "3e1973406f4ea00b8e4120160ed4acae82fd0d0d",
         "dirs": [
           "luci-app-cloudflarespeedtest"
+        ]
+      },
+      "luci-app-ddnsto": {
+        "repo": "https://github.com/linkease/ddnsto-openwrt-package",
+        "branch": null,
+        "commit": "b58be9d5f1fda0421f9eb0676c317ae2704c1243",
+        "dirs": [
+          "ddnsto",
+          "luci-app-ddnsto"
         ]
       },
       "smartdns": {
@@ -109,51 +142,18 @@
           "zapret2"
         ]
       },
-      "openwrt-passwall-packages": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
-        "branch": null,
-        "commit": "f28b775478a55e041d4316f9298707988fdfe6d7",
-        "dirs": [
-          "chinadns-ng",
-          "dns2socks",
-          "geoview",
-          "hysteria",
-          "ipt2socks",
-          "microsocks",
-          "naiveproxy",
-          "shadow-tls",
-          "shadowsocks-rust",
-          "shadowsocksr-libev",
-          "simple-obfs",
-          "sing-box",
-          "tcping",
-          "v2ray-geodata",
-          "v2ray-plugin",
-          "xray-core",
-          "xray-plugin"
-        ]
-      },
       "luci-app-passwall2": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
         "branch": null,
-        "commit": "73964c0cc6e7adddfa96a728515c5a7eb936dd0c",
+        "commit": "07d5968bea8a984a79bb744b8d1540ce3bfafbc1",
         "dirs": [
           "luci-app-passwall2"
-        ]
-      },
-      "luci-app-ddnsto": {
-        "repo": "https://github.com/linkease/ddnsto-openwrt-package",
-        "branch": null,
-        "commit": "b58be9d5f1fda0421f9eb0676c317ae2704c1243",
-        "dirs": [
-          "ddnsto",
-          "luci-app-ddnsto"
         ]
       },
       "luci-theme-argon": {
         "repo": "https://github.com/jerrykuku/luci-theme-argon",
         "branch": null,
-        "commit": "8897bca0da72cc56adc3099d33851da144adfe63",
+        "commit": "f3dfefb71b3790c28e372dd392adb152ae87e2a3",
         "dirs": [
           "luci-theme-argon"
         ]
