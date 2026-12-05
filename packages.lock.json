@@ -649,20 +649,20 @@
           "lucky"
         ]
       },
-      "luci-app-pushbot": {
-        "repo": "https://github.com/zzsj0928/luci-app-pushbot",
-        "branch": null,
-        "commit": "f70fc3d9bc821b340673965a616a232e473a77ba",
-        "dirs": [
-          "luci-app-pushbot"
-        ]
-      },
       "irqbalance": {
         "repo": "https://github.com/openwrt/packages",
         "branch": null,
-        "commit": "ec6a771309d36ce0b7f18f57aa780161a0a46b76",
+        "commit": "f035d031fdb99a172d1975ad18f839ea3afa494f",
         "dirs": [
           "irqbalance"
+        ]
+      },
+      "luci-app-pushbot": {
+        "repo": "https://github.com/zzsj0928/luci-app-pushbot",
+        "branch": null,
+        "commit": "8cb0fd788e5af1d7eb0e21246e063c4e9c4cfc33",
+        "dirs": [
+          "luci-app-pushbot"
         ]
       }
     }
