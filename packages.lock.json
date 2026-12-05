@@ -178,7 +178,7 @@
       "tailscale": {
         "repo": "https://github.com/openwrt/packages/",
         "branch": null,
-        "commit": "ec6a771309d36ce0b7f18f57aa780161a0a46b76",
+        "commit": "f035d031fdb99a172d1975ad18f839ea3afa494f",
         "dirs": [
           "tailscale"
         ]
