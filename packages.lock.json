@@ -188,6 +188,14 @@
           "luci-app-cloudflarespeedtest"
         ]
       },
+      "luci-app-control-guest-wifi": {
+        "repo": "https://github.com/zxlhhyccc/bf-package-master",
+        "branch": null,
+        "commit": "70d2c263520e1429301e324c49c2c523055c2e83",
+        "dirs": [
+          "luci-app-control-guest-wifi"
+        ]
+      },
       "luci-app-dnsfilter": {
         "repo": "https://github.com/kiddin9/luci-app-dnsfilter",
         "branch": null,
@@ -275,6 +283,14 @@
           "README.md",
           "iptvhelper",
           "luci-app-iptvhelper"
+        ]
+      },
+      "irqbalance": {
+        "repo": "https://github.com/openwrt/packages",
+        "branch": null,
+        "commit": "368503dd8c17c721951794674f6e704518da93b9",
+        "dirs": [
+          "irqbalance"
         ]
       },
       "libtorrent-rasterbar": {
@@ -658,26 +674,10 @@
           "xmurp-ua"
         ]
       },
-      "luci-app-control-guest-wifi": {
-        "repo": "https://github.com/zxlhhyccc/bf-package-master",
-        "branch": null,
-        "commit": "70d2c263520e1429301e324c49c2c523055c2e83",
-        "dirs": [
-          "luci-app-control-guest-wifi"
-        ]
-      },
-      "irqbalance": {
-        "repo": "https://github.com/openwrt/packages",
-        "branch": null,
-        "commit": "368503dd8c17c721951794674f6e704518da93b9",
-        "dirs": [
-          "irqbalance"
-        ]
-      },
       "shadow-tls": {
         "repo": "https://github.com/fw876/helloworld",
         "branch": null,
-        "commit": "5e19ddfb381fdb7aaecb0629b1c47b441f276f5a",
+        "commit": "aee2f1b42267b20c3ba42ca7a542bc7a384f5b7b",
         "dirs": [
           "lua-neturl",
           "luci-app-ssr-plus",
