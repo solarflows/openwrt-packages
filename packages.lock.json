@@ -123,28 +123,12 @@
           "luci-app-beardropper"
         ]
       },
-      "cdnspeedtest": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "7a34fbb3596b47fd6d6438263f2d3d578c8f5c7c",
-        "dirs": [
-          "cdnspeedtest"
-        ]
-      },
       "luci-app-cloudflarespeedtest": {
         "repo": "https://github.com/mingxiaoyu/luci-app-cloudflarespeedtest",
         "branch": null,
         "commit": "4229177d5349dda8703271e08816b6b46130630a",
         "dirs": [
           "luci-app-cloudflarespeedtest"
-        ]
-      },
-      "luci-app-control-guest-wifi": {
-        "repo": "https://github.com/zxlhhyccc/bf-package-master",
-        "branch": null,
-        "commit": "0a0f7169f4f78f8210becc678fcbdc9c1fcf0fe5",
-        "dirs": [
-          "luci-app-control-guest-wifi"
         ]
       },
       "luci-app-dnsfilter": {
@@ -161,14 +145,6 @@
         "commit": "6fd9937954e0b080bf07967182d714ea21fe7eb1",
         "dirs": [
           "luci-app-dockerman"
-        ]
-      },
-      "filebrowser": {
-        "repo": "https://github.com/immortalwrt/packages/",
-        "branch": null,
-        "commit": "7a34fbb3596b47fd6d6438263f2d3d578c8f5c7c",
-        "dirs": [
-          "filebrowser"
         ]
       },
       "luci-app-filebrowser": {
@@ -217,14 +193,6 @@
           "luci-app-ikoolproxy"
         ]
       },
-      "luci-app-iperf": {
-        "repo": "https://github.com/Ysurac/openmptcprouter-feeds",
-        "branch": null,
-        "commit": "a09d539042ca005b3aad54c9eacc5254709824f6",
-        "dirs": [
-          "luci-app-iperf"
-        ]
-      },
       "openwrt-iptvhelper": {
         "repo": "https://github.com/riverscn/openwrt-iptvhelper",
         "branch": null,
@@ -234,22 +202,6 @@
           "README.md",
           "iptvhelper",
           "luci-app-iptvhelper"
-        ]
-      },
-      "irqbalance": {
-        "repo": "https://github.com/openwrt/packages",
-        "branch": null,
-        "commit": "3bb823c6154eb44c1ab5bd7c772d1ab3b7ea1a32",
-        "dirs": [
-          "irqbalance"
-        ]
-      },
-      "libtorrent-rasterbar": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "7a34fbb3596b47fd6d6438263f2d3d578c8f5c7c",
-        "dirs": [
-          "libtorrent-rasterbar"
         ]
       },
       "istore": {
@@ -379,14 +331,6 @@
           "luci-app-netdata"
         ]
       },
-      "ngrokc": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "7a34fbb3596b47fd6d6438263f2d3d578c8f5c7c",
-        "dirs": [
-          "ngrokc"
-        ]
-      },
       "luci-app-nodogsplash": {
         "repo": "https://github.com/tty228/luci-app-nodogsplash",
         "branch": null,
@@ -487,14 +431,6 @@
           "luci-app-smartdns"
         ]
       },
-      "smartdns": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "7a34fbb3596b47fd6d6438263f2d3d578c8f5c7c",
-        "dirs": [
-          "smartdns"
-        ]
-      },
       "luci-app-smartinfo": {
         "repo": "https://github.com/huajijam/luci-app-smartinfo",
         "branch": null,
@@ -517,17 +453,6 @@
         "commit": "3ad0ae006d3ec96f4753bd9f8dffc7a0e2cb6d34",
         "dirs": [
           "sms-tool"
-        ]
-      },
-      "shadow-tls": {
-        "repo": "https://github.com/fw876/helloworld",
-        "branch": null,
-        "commit": "b719f6272b8980be760da46b7cc324b892863f7b",
-        "dirs": [
-          "lua-neturl",
-          "luci-app-ssr-plus",
-          "redsocks2",
-          "shadow-tls"
         ]
       },
       "openwrt-subconverter": {
@@ -663,6 +588,81 @@
         "commit": "c8c78508501226ed02ad3ddc255defd592991332",
         "dirs": [
           "luci-app-pushbot"
+        ]
+      },
+      "cdnspeedtest": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
+        "dirs": [
+          "cdnspeedtest"
+        ]
+      },
+      "luci-app-control-guest-wifi": {
+        "repo": "https://github.com/zxlhhyccc/bf-package-master",
+        "branch": null,
+        "commit": "bca3da782d6915ff5482caace678bcdc6ca6ee56",
+        "dirs": [
+          "luci-app-control-guest-wifi"
+        ]
+      },
+      "filebrowser": {
+        "repo": "https://github.com/immortalwrt/packages/",
+        "branch": null,
+        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
+        "dirs": [
+          "filebrowser"
+        ]
+      },
+      "luci-app-iperf": {
+        "repo": "https://github.com/Ysurac/openmptcprouter-feeds",
+        "branch": null,
+        "commit": "daf7aa00b1c9900d88fd109f6d46f6dc03f5489f",
+        "dirs": [
+          "luci-app-iperf"
+        ]
+      },
+      "irqbalance": {
+        "repo": "https://github.com/openwrt/packages",
+        "branch": null,
+        "commit": "a0adbab2c274e64a2d6a21833b3cfe7edf53b102",
+        "dirs": [
+          "irqbalance"
+        ]
+      },
+      "libtorrent-rasterbar": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
+        "dirs": [
+          "libtorrent-rasterbar"
+        ]
+      },
+      "ngrokc": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
+        "dirs": [
+          "ngrokc"
+        ]
+      },
+      "smartdns": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
+        "dirs": [
+          "smartdns"
+        ]
+      },
+      "shadow-tls": {
+        "repo": "https://github.com/fw876/helloworld",
+        "branch": null,
+        "commit": "9b489df46135e862b26b325c64aaee7a80499494",
+        "dirs": [
+          "lua-neturl",
+          "luci-app-ssr-plus",
+          "redsocks2",
+          "shadow-tls"
         ]
       }
     }
