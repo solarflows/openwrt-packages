@@ -9,14 +9,6 @@
           "luci-theme-argon"
         ]
       },
-      "cdnspeedtest": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "7a34fbb3596b47fd6d6438263f2d3d578c8f5c7c",
-        "dirs": [
-          "cdnspeedtest"
-        ]
-      },
       "luci-app-dnsfilter": {
         "repo": "https://github.com/kiddin9/luci-app-dnsfilter",
         "branch": null,
@@ -92,14 +84,6 @@
           "luci-app-wechatpush"
         ]
       },
-      "tailscale": {
-        "repo": "https://github.com/openwrt/packages/",
-        "branch": null,
-        "commit": "3bb823c6154eb44c1ab5bd7c772d1ab3b7ea1a32",
-        "dirs": [
-          "tailscale"
-        ]
-      },
       "wrtbwmon": {
         "repo": "https://github.com/padavanonly/immortalwrt-mt798x-24.10",
         "branch": null,
@@ -108,14 +92,6 @@
           "luci-app-mwan3helper-chinaroute",
           "luci-app-wrtbwmon",
           "wrtbwmon"
-        ]
-      },
-      "arp-scan": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "7a34fbb3596b47fd6d6438263f2d3d578c8f5c7c",
-        "dirs": [
-          "arp-scan"
         ]
       },
       "luci-app-cloudflarespeedtest": {
@@ -167,20 +143,44 @@
           "luci-app-argon-config"
         ]
       },
-      "zerotier": {
-        "repo": "https://github.com/coolsnowwolf/packages",
-        "branch": null,
-        "commit": "ebf77af5ce221e140ee4eb5f1dba3705aaf2df45",
-        "dirs": [
-          "zerotier"
-        ]
-      },
       "luci-app-zerotier": {
         "repo": "https://github.com/zhengmz/luci-app-zerotier",
         "branch": null,
         "commit": "e35ead533d78f58203126693accd04f0d83c7f4b",
         "dirs": [
           "luci-app-zerotier"
+        ]
+      },
+      "cdnspeedtest": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
+        "dirs": [
+          "cdnspeedtest"
+        ]
+      },
+      "tailscale": {
+        "repo": "https://github.com/openwrt/packages/",
+        "branch": null,
+        "commit": "a0adbab2c274e64a2d6a21833b3cfe7edf53b102",
+        "dirs": [
+          "tailscale"
+        ]
+      },
+      "arp-scan": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
+        "dirs": [
+          "arp-scan"
+        ]
+      },
+      "zerotier": {
+        "repo": "https://github.com/coolsnowwolf/packages",
+        "branch": null,
+        "commit": "9b81ff5c0413590024741404f0ea1311f9476bc4",
+        "dirs": [
+          "zerotier"
         ]
       }
     }
