@@ -60,14 +60,6 @@
           "luci-app-passwall"
         ]
       },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
-        "branch": null,
-        "commit": "07d5968bea8a984a79bb744b8d1540ce3bfafbc1",
-        "dirs": [
-          "luci-app-passwall2"
-        ]
-      },
       "luci-app-cloudflarespeedtest": {
         "repo": "https://github.com/stevenjoezhang/luci-app-cloudflarespeedtest",
         "branch": null,
@@ -125,14 +117,6 @@
           "luci-app-podman"
         ]
       },
-      "luci-theme-argon": {
-        "repo": "https://github.com/jerrykuku/luci-theme-argon",
-        "branch": null,
-        "commit": "f3dfefb71b3790c28e372dd392adb152ae87e2a3",
-        "dirs": [
-          "luci-theme-argon"
-        ]
-      },
       "luci-theme-aurora": {
         "repo": "https://github.com/eamonxg/luci-theme-aurora",
         "branch": null,
@@ -156,6 +140,22 @@
         "dirs": [
           "luci-app-zapret2",
           "zapret2"
+        ]
+      },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "0c4c3b516ed78ef3856f115def9ac410660648d1",
+        "dirs": [
+          "luci-app-passwall2"
+        ]
+      },
+      "luci-theme-argon": {
+        "repo": "https://github.com/jerrykuku/luci-theme-argon",
+        "branch": null,
+        "commit": "e570cb3d0e2ad4f9d5105d30a55aaa5938a384f6",
+        "dirs": [
+          "luci-theme-argon"
         ]
       }
     }
