@@ -139,6 +139,14 @@
           "luci-app-cloudflarespeedtest"
         ]
       },
+      "luci-app-control-guest-wifi": {
+        "repo": "https://github.com/zxlhhyccc/bf-package-master",
+        "branch": null,
+        "commit": "44afcce0a059ea42ed3f3e4631d70a00f91183f7",
+        "dirs": [
+          "luci-app-control-guest-wifi"
+        ]
+      },
       "luci-app-dnsfilter": {
         "repo": "https://github.com/kiddin9/luci-app-dnsfilter",
         "branch": null,
@@ -185,19 +193,6 @@
         "commit": "fadaa676104f59ff6ace480a780a258d846d0aec",
         "dirs": [
           "homeproxy"
-        ]
-      },
-      "natter": {
-        "repo": "https://github.com/Hyy2001X/AutoBuild-Packages",
-        "branch": null,
-        "commit": "276d594e7ed7d3d3e3bf572ff0334ace300f2645",
-        "dirs": [
-          "luci-app-adguardhome",
-          "luci-app-natter",
-          "luci-app-onliner",
-          "luci-app-webd",
-          "natter",
-          "webd"
         ]
       },
       "luci-app-ikoolproxy": {
@@ -430,6 +425,14 @@
           "luci-app-passwall"
         ]
       },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "0c4c3b516ed78ef3856f115def9ac410660648d1",
+        "dirs": [
+          "luci-app-passwall2"
+        ]
+      },
       "pikpak-webdav": {
         "repo": "https://github.com/ykxVK8yL5L/pikpak-webdav",
         "branch": null,
@@ -493,6 +496,17 @@
         "commit": "3ad0ae006d3ec96f4753bd9f8dffc7a0e2cb6d34",
         "dirs": [
           "sms-tool"
+        ]
+      },
+      "shadow-tls": {
+        "repo": "https://github.com/fw876/helloworld",
+        "branch": null,
+        "commit": "a42a911fe2039d4ba93c026d1aac92a1e97a7ae3",
+        "dirs": [
+          "lua-neturl",
+          "luci-app-ssr-plus",
+          "redsocks2",
+          "shadow-tls"
         ]
       },
       "openwrt-subconverter": {
@@ -630,39 +644,25 @@
           "luci-app-pushbot"
         ]
       },
-      "luci-app-control-guest-wifi": {
-        "repo": "https://github.com/zxlhhyccc/bf-package-master",
+      "natter": {
+        "repo": "https://github.com/Hyy2001X/AutoBuild-Packages",
         "branch": null,
-        "commit": "44afcce0a059ea42ed3f3e4631d70a00f91183f7",
+        "commit": "a5f776e0dfa2404144d4d139d965007cfb517242",
         "dirs": [
-          "luci-app-control-guest-wifi"
+          "luci-app-adguardhome",
+          "luci-app-natter",
+          "luci-app-onliner",
+          "luci-app-webd",
+          "natter",
+          "webd"
         ]
       },
       "irqbalance": {
         "repo": "https://github.com/openwrt/packages",
         "branch": null,
-        "commit": "e33b91d7d0e47d646b9eabe930bfbfd885ba88ec",
+        "commit": "07c0d4583746aeed2179e3bf6fbde6d8565da0b8",
         "dirs": [
           "irqbalance"
-        ]
-      },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
-        "branch": null,
-        "commit": "0c4c3b516ed78ef3856f115def9ac410660648d1",
-        "dirs": [
-          "luci-app-passwall2"
-        ]
-      },
-      "shadow-tls": {
-        "repo": "https://github.com/fw876/helloworld",
-        "branch": null,
-        "commit": "a42a911fe2039d4ba93c026d1aac92a1e97a7ae3",
-        "dirs": [
-          "lua-neturl",
-          "luci-app-ssr-plus",
-          "redsocks2",
-          "shadow-tls"
         ]
       }
     }
