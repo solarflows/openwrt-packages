@@ -76,14 +76,6 @@
           "luci-app-passwall"
         ]
       },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
-        "branch": null,
-        "commit": "0c4c3b516ed78ef3856f115def9ac410660648d1",
-        "dirs": [
-          "luci-app-passwall2"
-        ]
-      },
       "luci-app-wechatpush": {
         "repo": "https://github.com/tty228/luci-app-wechatpush",
         "branch": null,
@@ -149,14 +141,6 @@
           "luci-app-argon-config"
         ]
       },
-      "zerotier": {
-        "repo": "https://github.com/coolsnowwolf/packages",
-        "branch": null,
-        "commit": "e24c1bf26b619dc1800375e038b76e57f08c58c7",
-        "dirs": [
-          "zerotier"
-        ]
-      },
       "luci-app-zerotier": {
         "repo": "https://github.com/zhengmz/luci-app-zerotier",
         "branch": null,
@@ -165,10 +149,18 @@
           "luci-app-zerotier"
         ]
       },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "bc90b12dd2ca54b956b207973cddb75aa1b79def",
+        "dirs": [
+          "luci-app-passwall2"
+        ]
+      },
       "tailscale": {
         "repo": "https://github.com/openwrt/packages/",
         "branch": null,
-        "commit": "07c0d4583746aeed2179e3bf6fbde6d8565da0b8",
+        "commit": "b54c4d4971401b1bd2d183704bfd634e95729ca5",
         "dirs": [
           "tailscale"
         ]
@@ -176,11 +168,19 @@
       "wrtbwmon": {
         "repo": "https://github.com/padavanonly/immortalwrt-mt798x-24.10",
         "branch": null,
-        "commit": "31a18871e0c7a30d1f335e1c577ecf4bb06cc6c5",
+        "commit": "c7b9308b29a040cf6b17dffdbce83848107553d2",
         "dirs": [
           "luci-app-mwan3helper-chinaroute",
           "luci-app-wrtbwmon",
           "wrtbwmon"
+        ]
+      },
+      "zerotier": {
+        "repo": "https://github.com/coolsnowwolf/packages",
+        "branch": null,
+        "commit": "cdd2a5cadc4379b49ff1984cb1a70f0d9d11928a",
+        "dirs": [
+          "zerotier"
         ]
       }
     }
