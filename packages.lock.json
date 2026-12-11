@@ -9,14 +9,6 @@
           "luci-theme-argon"
         ]
       },
-      "cdnspeedtest": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
-        "dirs": [
-          "cdnspeedtest"
-        ]
-      },
       "luci-app-dnsfilter": {
         "repo": "https://github.com/kiddin9/luci-app-dnsfilter",
         "branch": null,
@@ -76,6 +68,14 @@
           "luci-app-passwall"
         ]
       },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "bc90b12dd2ca54b956b207973cddb75aa1b79def",
+        "dirs": [
+          "luci-app-passwall2"
+        ]
+      },
       "luci-app-wechatpush": {
         "repo": "https://github.com/tty228/luci-app-wechatpush",
         "branch": null,
@@ -84,12 +84,14 @@
           "luci-app-wechatpush"
         ]
       },
-      "arp-scan": {
-        "repo": "https://github.com/immortalwrt/packages",
+      "wrtbwmon": {
+        "repo": "https://github.com/padavanonly/immortalwrt-mt798x-24.10",
         "branch": null,
-        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
+        "commit": "c7b9308b29a040cf6b17dffdbce83848107553d2",
         "dirs": [
-          "arp-scan"
+          "luci-app-mwan3helper-chinaroute",
+          "luci-app-wrtbwmon",
+          "wrtbwmon"
         ]
       },
       "luci-app-cloudflarespeedtest": {
@@ -98,15 +100,6 @@
         "commit": "3e1973406f4ea00b8e4120160ed4acae82fd0d0d",
         "dirs": [
           "luci-app-cloudflarespeedtest"
-        ]
-      },
-      "luci-app-ddnsto": {
-        "repo": "https://github.com/linkease/ddnsto-openwrt-package",
-        "branch": null,
-        "commit": "b58be9d5f1fda0421f9eb0676c317ae2704c1243",
-        "dirs": [
-          "ddnsto",
-          "luci-app-ddnsto"
         ]
       },
       "smartdns": {
@@ -149,36 +142,43 @@
           "luci-app-zerotier"
         ]
       },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+      "cdnspeedtest": {
+        "repo": "https://github.com/immortalwrt/packages",
         "branch": null,
-        "commit": "bc90b12dd2ca54b956b207973cddb75aa1b79def",
+        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
         "dirs": [
-          "luci-app-passwall2"
+          "cdnspeedtest"
         ]
       },
       "tailscale": {
         "repo": "https://github.com/openwrt/packages/",
         "branch": null,
-        "commit": "b54c4d4971401b1bd2d183704bfd634e95729ca5",
+        "commit": "b53838e7c160f8c8f570882ad3e77e4953e51cf4",
         "dirs": [
           "tailscale"
         ]
       },
-      "wrtbwmon": {
-        "repo": "https://github.com/padavanonly/immortalwrt-mt798x-24.10",
+      "arp-scan": {
+        "repo": "https://github.com/immortalwrt/packages",
         "branch": null,
-        "commit": "c7b9308b29a040cf6b17dffdbce83848107553d2",
+        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
         "dirs": [
-          "luci-app-mwan3helper-chinaroute",
-          "luci-app-wrtbwmon",
-          "wrtbwmon"
+          "arp-scan"
+        ]
+      },
+      "luci-app-ddnsto": {
+        "repo": "https://github.com/linkease/ddnsto-openwrt-package",
+        "branch": null,
+        "commit": "1ff8593c94d80fe1565e7142331b54e4978d5ced",
+        "dirs": [
+          "ddnsto",
+          "luci-app-ddnsto"
         ]
       },
       "zerotier": {
         "repo": "https://github.com/coolsnowwolf/packages",
         "branch": null,
-        "commit": "cdd2a5cadc4379b49ff1984cb1a70f0d9d11928a",
+        "commit": "4b544593f6a21f09b6343dc3585506a02ff34772",
         "dirs": [
           "zerotier"
         ]
