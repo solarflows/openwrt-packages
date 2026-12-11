@@ -123,14 +123,6 @@
           "luci-app-beardropper"
         ]
       },
-      "cdnspeedtest": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
-        "dirs": [
-          "cdnspeedtest"
-        ]
-      },
       "luci-app-cloudflarespeedtest": {
         "repo": "https://github.com/mingxiaoyu/luci-app-cloudflarespeedtest",
         "branch": null,
@@ -153,14 +145,6 @@
         "commit": "6fd9937954e0b080bf07967182d714ea21fe7eb1",
         "dirs": [
           "luci-app-dockerman"
-        ]
-      },
-      "filebrowser": {
-        "repo": "https://github.com/immortalwrt/packages/",
-        "branch": null,
-        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
-        "dirs": [
-          "filebrowser"
         ]
       },
       "luci-app-filebrowser": {
@@ -196,14 +180,6 @@
           "luci-app-ikoolproxy"
         ]
       },
-      "luci-app-iperf": {
-        "repo": "https://github.com/Ysurac/openmptcprouter-feeds",
-        "branch": null,
-        "commit": "daf7aa00b1c9900d88fd109f6d46f6dc03f5489f",
-        "dirs": [
-          "luci-app-iperf"
-        ]
-      },
       "openwrt-iptvhelper": {
         "repo": "https://github.com/riverscn/openwrt-iptvhelper",
         "branch": null,
@@ -213,14 +189,6 @@
           "README.md",
           "iptvhelper",
           "luci-app-iptvhelper"
-        ]
-      },
-      "libtorrent-rasterbar": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
-        "dirs": [
-          "libtorrent-rasterbar"
         ]
       },
       "istore": {
@@ -265,30 +233,6 @@
         "commit": "a595baefa686fdd2f5b5f64820fb1b5a38749165",
         "dirs": [
           "app-store-ui"
-        ]
-      },
-      "nas-packages": {
-        "repo": "https://github.com/linkease/nas-packages",
-        "branch": null,
-        "commit": "0ab76485a991cccd7fa04a6bfe101ecf4aaff239",
-        "dirs": [
-          "baidudrive",
-          "ddnsto",
-          "dockermanager",
-          "ffmpeg-remux",
-          "floatip",
-          "istoreenhance",
-          "ks-cli",
-          "linkease",
-          "linkease-app-entry",
-          "linkease-common-bin",
-          "linkease-runtime-transition",
-          "linkeasefull",
-          "linkeasefull-web",
-          "quickstart",
-          "quickstart-netpolicy",
-          "unishare",
-          "webdav2"
         ]
       },
       "geo2txt": {
@@ -350,14 +294,6 @@
           "luci-app-netdata"
         ]
       },
-      "ngrokc": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
-        "dirs": [
-          "ngrokc"
-        ]
-      },
       "luci-app-nodogsplash": {
         "repo": "https://github.com/tty228/luci-app-nodogsplash",
         "branch": null,
@@ -417,6 +353,14 @@
           "luci-app-passwall"
         ]
       },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "bc90b12dd2ca54b956b207973cddb75aa1b79def",
+        "dirs": [
+          "luci-app-passwall2"
+        ]
+      },
       "pikpak-webdav": {
         "repo": "https://github.com/ykxVK8yL5L/pikpak-webdav",
         "branch": null,
@@ -448,14 +392,6 @@
         "commit": "cddf8cd04869ffd69c8aa9b01eb58b10f7ba41ca",
         "dirs": [
           "luci-app-smartdns"
-        ]
-      },
-      "smartdns": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "0331ea84299560224a3e171eb01822cdbd481d98",
-        "dirs": [
-          "smartdns"
         ]
       },
       "luci-app-smartinfo": {
@@ -617,18 +553,34 @@
           "luci-app-pushbot"
         ]
       },
+      "cdnspeedtest": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
+        "dirs": [
+          "cdnspeedtest"
+        ]
+      },
       "luci-app-control-guest-wifi": {
         "repo": "https://github.com/zxlhhyccc/bf-package-master",
         "branch": null,
-        "commit": "ce47634aa077de26c2dbe0996699c37a26c27ade",
+        "commit": "10d772b91850fd2f63923018bf3e816d13ae51ce",
         "dirs": [
           "luci-app-control-guest-wifi"
+        ]
+      },
+      "filebrowser": {
+        "repo": "https://github.com/immortalwrt/packages/",
+        "branch": null,
+        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
+        "dirs": [
+          "filebrowser"
         ]
       },
       "natter": {
         "repo": "https://github.com/Hyy2001X/AutoBuild-Packages",
         "branch": null,
-        "commit": "5a3140e801092f632830188d47413be8b1e69b3b",
+        "commit": "cee5ce9f61b7b923e9240343fce557790b187ef8",
         "dirs": [
           "luci-app-adguardhome",
           "luci-app-natter",
@@ -638,26 +590,74 @@
           "webd"
         ]
       },
+      "luci-app-iperf": {
+        "repo": "https://github.com/Ysurac/openmptcprouter-feeds",
+        "branch": null,
+        "commit": "765796bfbf32858dde20864be02d276d8cfd743a",
+        "dirs": [
+          "luci-app-iperf"
+        ]
+      },
       "irqbalance": {
         "repo": "https://github.com/openwrt/packages",
         "branch": null,
-        "commit": "b54c4d4971401b1bd2d183704bfd634e95729ca5",
+        "commit": "b53838e7c160f8c8f570882ad3e77e4953e51cf4",
         "dirs": [
           "irqbalance"
         ]
       },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+      "libtorrent-rasterbar": {
+        "repo": "https://github.com/immortalwrt/packages",
         "branch": null,
-        "commit": "bc90b12dd2ca54b956b207973cddb75aa1b79def",
+        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
         "dirs": [
-          "luci-app-passwall2"
+          "libtorrent-rasterbar"
+        ]
+      },
+      "nas-packages": {
+        "repo": "https://github.com/linkease/nas-packages",
+        "branch": null,
+        "commit": "a3f9f1053732101739fcd832f98f8c999f9e7476",
+        "dirs": [
+          "baidudrive",
+          "ddnsto",
+          "dockermanager",
+          "ffmpeg-remux",
+          "floatip",
+          "istoreenhance",
+          "ks-cli",
+          "linkease",
+          "linkease-app-entry",
+          "linkease-common-bin",
+          "linkease-runtime-transition",
+          "linkeasefull",
+          "linkeasefull-web",
+          "quickstart",
+          "quickstart-netpolicy",
+          "unishare",
+          "webdav2"
+        ]
+      },
+      "ngrokc": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
+        "dirs": [
+          "ngrokc"
+        ]
+      },
+      "smartdns": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
+        "dirs": [
+          "smartdns"
         ]
       },
       "shadow-tls": {
         "repo": "https://github.com/fw876/helloworld",
         "branch": null,
-        "commit": "95563ee5780b86ccbd606eb07c7933213d8f23d1",
+        "commit": "82851899f9f67e565bac86017b6ca4b3fcaebeef",
         "dirs": [
           "lua-neturl",
           "luci-app-ssr-plus",
