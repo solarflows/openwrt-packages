@@ -9,6 +9,14 @@
           "luci-theme-argon"
         ]
       },
+      "cdnspeedtest": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
+        "dirs": [
+          "cdnspeedtest"
+        ]
+      },
       "luci-app-dnsfilter": {
         "repo": "https://github.com/kiddin9/luci-app-dnsfilter",
         "branch": null,
@@ -34,30 +42,6 @@
           "geo2txt",
           "luci-app-mosdns",
           "mosdns"
-        ]
-      },
-      "openwrt-passwall-packages": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
-        "branch": null,
-        "commit": "009e8168cbbe1262f6cb65a385a28c9b1d82ae66",
-        "dirs": [
-          "chinadns-ng",
-          "dns2socks",
-          "geoview",
-          "hysteria",
-          "ipt2socks",
-          "microsocks",
-          "naiveproxy",
-          "shadow-tls",
-          "shadowsocks-rust",
-          "shadowsocksr-libev",
-          "simple-obfs",
-          "sing-box",
-          "tcping",
-          "v2ray-geodata",
-          "v2ray-plugin",
-          "xray-core",
-          "xray-plugin"
         ]
       },
       "luci-app-passwall": {
@@ -94,12 +78,29 @@
           "wrtbwmon"
         ]
       },
+      "arp-scan": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
+        "dirs": [
+          "arp-scan"
+        ]
+      },
       "luci-app-cloudflarespeedtest": {
         "repo": "https://github.com/stevenjoezhang/luci-app-cloudflarespeedtest",
         "branch": null,
         "commit": "3e1973406f4ea00b8e4120160ed4acae82fd0d0d",
         "dirs": [
           "luci-app-cloudflarespeedtest"
+        ]
+      },
+      "luci-app-ddnsto": {
+        "repo": "https://github.com/linkease/ddnsto-openwrt-package",
+        "branch": null,
+        "commit": "1ff8593c94d80fe1565e7142331b54e4978d5ced",
+        "dirs": [
+          "ddnsto",
+          "luci-app-ddnsto"
         ]
       },
       "smartdns": {
@@ -142,43 +143,42 @@
           "luci-app-zerotier"
         ]
       },
-      "cdnspeedtest": {
-        "repo": "https://github.com/immortalwrt/packages",
+      "openwrt-passwall-packages": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
         "branch": null,
-        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
+        "commit": "21737c8705fee0f8deaf95acc024fce5038b68cd",
         "dirs": [
-          "cdnspeedtest"
+          "chinadns-ng",
+          "dns2socks",
+          "geoview",
+          "hysteria",
+          "ipt2socks",
+          "microsocks",
+          "naiveproxy",
+          "shadow-tls",
+          "shadowsocks-rust",
+          "shadowsocksr-libev",
+          "simple-obfs",
+          "sing-box",
+          "tcping",
+          "v2ray-geodata",
+          "v2ray-plugin",
+          "xray-core",
+          "xray-plugin"
         ]
       },
       "tailscale": {
         "repo": "https://github.com/openwrt/packages/",
         "branch": null,
-        "commit": "b53838e7c160f8c8f570882ad3e77e4953e51cf4",
+        "commit": "c73ff30d538ab71d2ab5bb929915189e5a5cd585",
         "dirs": [
           "tailscale"
-        ]
-      },
-      "arp-scan": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
-        "dirs": [
-          "arp-scan"
-        ]
-      },
-      "luci-app-ddnsto": {
-        "repo": "https://github.com/linkease/ddnsto-openwrt-package",
-        "branch": null,
-        "commit": "1ff8593c94d80fe1565e7142331b54e4978d5ced",
-        "dirs": [
-          "ddnsto",
-          "luci-app-ddnsto"
         ]
       },
       "zerotier": {
         "repo": "https://github.com/coolsnowwolf/packages",
         "branch": null,
-        "commit": "4b544593f6a21f09b6343dc3585506a02ff34772",
+        "commit": "ede634e1b84b325f7308c4e7fec97c2c1389831d",
         "dirs": [
           "zerotier"
         ]
