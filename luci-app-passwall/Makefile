@@ -7,8 +7,8 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=luci-app-passwall
-PKG_VERSION:=26.11.23
-PKG_RELEASE:=1
+PKG_VERSION:=26.12.13
+PKG_RELEASE:=39
 PKG_PO_VERSION:=$(PKG_VERSION)
 
 PKG_CONFIG_DEPENDS:= \
@@ -171,9 +171,6 @@ define Package/$(PKG_NAME)/conffiles
 /etc/passwall/rules/proxy_ip
 /etc/passwall/
 endef
-
-# Downstream release revision anchor (single source of truth for feed builds)
-PKG_RELEASE:=38
 
 include $(TOPDIR)/feeds/luci/luci.mk
 
