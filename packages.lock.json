@@ -123,6 +123,15 @@
           "luci-app-advanced"
         ]
       },
+      "airconnect": {
+        "repo": "https://github.com/sbwml/luci-app-airconnect",
+        "branch": null,
+        "commit": "4000500d278c15e416741648f892d85dab7f36d5",
+        "dirs": [
+          "airconnect",
+          "luci-app-airconnect"
+        ]
+      },
       "luci-app-amlogic": {
         "repo": "https://github.com/ophub/luci-app-amlogic",
         "branch": null,
@@ -163,14 +172,6 @@
           "luci-app-beardropper"
         ]
       },
-      "cdnspeedtest": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
-        "dirs": [
-          "cdnspeedtest"
-        ]
-      },
       "luci-app-cloudflarespeedtest": {
         "repo": "https://github.com/mingxiaoyu/luci-app-cloudflarespeedtest",
         "branch": null,
@@ -193,14 +194,6 @@
         "commit": "6fd9937954e0b080bf07967182d714ea21fe7eb1",
         "dirs": [
           "luci-app-dockerman"
-        ]
-      },
-      "filebrowser": {
-        "repo": "https://github.com/immortalwrt/packages/",
-        "branch": null,
-        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
-        "dirs": [
-          "filebrowser"
         ]
       },
       "luci-app-filebrowser": {
@@ -249,14 +242,6 @@
           "luci-app-ikoolproxy"
         ]
       },
-      "luci-app-iperf": {
-        "repo": "https://github.com/Ysurac/openmptcprouter-feeds",
-        "branch": null,
-        "commit": "765796bfbf32858dde20864be02d276d8cfd743a",
-        "dirs": [
-          "luci-app-iperf"
-        ]
-      },
       "openwrt-iptvhelper": {
         "repo": "https://github.com/riverscn/openwrt-iptvhelper",
         "branch": null,
@@ -266,14 +251,6 @@
           "README.md",
           "iptvhelper",
           "luci-app-iptvhelper"
-        ]
-      },
-      "libtorrent-rasterbar": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
-        "dirs": [
-          "libtorrent-rasterbar"
         ]
       },
       "istore": {
@@ -412,14 +389,6 @@
           "luci-app-netdata"
         ]
       },
-      "ngrokc": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
-        "dirs": [
-          "ngrokc"
-        ]
-      },
       "luci-app-nodogsplash": {
         "repo": "https://github.com/tty228/luci-app-nodogsplash",
         "branch": null,
@@ -448,12 +417,35 @@
           "luci-app-openclash"
         ]
       },
-      "luci-app-passwall": {
-        "repo": "https://github.com/solarflows/openwrt-passwall",
-        "branch": "custom",
-        "commit": "16cdd791b91b2d681195cbb8eaff7b83378818e4",
+      "openwrt-passwall-packages": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
+        "branch": null,
+        "commit": "c3dc849a9ed30c0620dc0f27d14f7d15c3e449c7",
         "dirs": [
-          "luci-app-passwall"
+          "chinadns-ng",
+          "dns2socks",
+          "geoview",
+          "hysteria",
+          "ipt2socks",
+          "microsocks",
+          "naiveproxy",
+          "shadowsocks-rust",
+          "shadowsocksr-libev",
+          "simple-obfs",
+          "sing-box",
+          "tcping",
+          "v2ray-geodata",
+          "v2ray-plugin",
+          "xray-core",
+          "xray-plugin"
+        ]
+      },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "f1d6aab0065cb8787d35b3a4aa3e428cea0a99a0",
+        "dirs": [
+          "luci-app-passwall2"
         ]
       },
       "pikpak-webdav": {
@@ -489,14 +481,6 @@
           "luci-app-smartdns"
         ]
       },
-      "smartdns": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "aac448d2694378962936c3f2b5cb5b45b68f489f",
-        "dirs": [
-          "smartdns"
-        ]
-      },
       "luci-app-smartinfo": {
         "repo": "https://github.com/huajijam/luci-app-smartinfo",
         "branch": null,
@@ -519,6 +503,17 @@
         "commit": "3ad0ae006d3ec96f4753bd9f8dffc7a0e2cb6d34",
         "dirs": [
           "sms-tool"
+        ]
+      },
+      "shadow-tls": {
+        "repo": "https://github.com/fw876/helloworld",
+        "branch": null,
+        "commit": "b4f279102c3a0a26d1b330f992925b87b3c8247f",
+        "dirs": [
+          "lua-neturl",
+          "luci-app-ssr-plus",
+          "redsocks2",
+          "shadow-tls"
         ]
       },
       "openwrt-subconverter": {
@@ -616,71 +611,76 @@
           "xmurp-ua"
         ]
       },
-      "airconnect": {
-        "repo": "https://github.com/sbwml/luci-app-airconnect",
+      "cdnspeedtest": {
+        "repo": "https://github.com/immortalwrt/packages",
         "branch": null,
-        "commit": "4000500d278c15e416741648f892d85dab7f36d5",
+        "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
         "dirs": [
-          "airconnect",
-          "luci-app-airconnect"
+          "cdnspeedtest"
         ]
       },
       "luci-app-control-guest-wifi": {
         "repo": "https://github.com/zxlhhyccc/bf-package-master",
         "branch": null,
-        "commit": "e8f2d41d66269d973647462ff1786059f04656ac",
+        "commit": "5746196f988ff0df866e2a9d2ff9a6535fd891ba",
         "dirs": [
           "luci-app-control-guest-wifi"
+        ]
+      },
+      "filebrowser": {
+        "repo": "https://github.com/immortalwrt/packages/",
+        "branch": null,
+        "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
+        "dirs": [
+          "filebrowser"
+        ]
+      },
+      "luci-app-iperf": {
+        "repo": "https://github.com/Ysurac/openmptcprouter-feeds",
+        "branch": null,
+        "commit": "afadef2b24c0a32531bdad5668f990d98aaeeecb",
+        "dirs": [
+          "luci-app-iperf"
         ]
       },
       "irqbalance": {
         "repo": "https://github.com/openwrt/packages",
         "branch": null,
-        "commit": "2cdd21341ffaff7d5c3f77776962ab0100c2267f",
+        "commit": "c09585ff96dd0334e9346bdb376c9128d730b5ab",
         "dirs": [
           "irqbalance"
         ]
       },
-      "openwrt-passwall-packages": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
+      "libtorrent-rasterbar": {
+        "repo": "https://github.com/immortalwrt/packages",
         "branch": null,
-        "commit": "c3dc849a9ed30c0620dc0f27d14f7d15c3e449c7",
+        "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
         "dirs": [
-          "chinadns-ng",
-          "dns2socks",
-          "geoview",
-          "hysteria",
-          "ipt2socks",
-          "microsocks",
-          "naiveproxy",
-          "shadowsocks-rust",
-          "shadowsocksr-libev",
-          "simple-obfs",
-          "sing-box",
-          "tcping",
-          "v2ray-geodata",
-          "v2ray-plugin",
-          "xray-core",
-          "xray-plugin"
+          "libtorrent-rasterbar"
         ]
       },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+      "ngrokc": {
+        "repo": "https://github.com/immortalwrt/packages",
         "branch": null,
-        "commit": "f1d6aab0065cb8787d35b3a4aa3e428cea0a99a0",
+        "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
         "dirs": [
-          "luci-app-passwall2"
+          "ngrokc"
         ]
       },
-      "shadow-tls": {
-        "repo": "https://github.com/fw876/helloworld",
-        "branch": null,
-        "commit": "b4f279102c3a0a26d1b330f992925b87b3c8247f",
+      "luci-app-passwall": {
+        "repo": "https://github.com/solarflows/openwrt-passwall",
+        "branch": "custom",
+        "commit": "e526968b5104da300645d7e9e22553ac900e205e",
         "dirs": [
-          "lua-neturl",
-          "luci-app-ssr-plus",
-          "redsocks2",
-          "shadow-tls"
+          "luci-app-passwall"
+        ]
+      },
+      "smartdns": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
+        "dirs": [
+          "smartdns"
         ]
       }
     }
