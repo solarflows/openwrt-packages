@@ -1330,6 +1330,10 @@ local default_file_tree = {
 local function get_api_json(url)
 	local gh_proxy = uci_get_c("@global_app[0]", "gh_proxy_url") or ""
 	local return_code, content
+	-- 融合：上游补全 gh_proxy 尾部斜杠；自研在直连 GitHub API 时绕过 gh_proxy，并由 curl_auto 兜底
+	if gh_proxy ~= "" then
+		if gh_proxy:sub(-1) ~= "/" then gh_proxy = gh_proxy .. "/" end
+	end
 	if gh_proxy ~= "" and not url:find("^https://api%.github%.com/") then
 		return_code, content = curl_direct(gh_proxy .. url, nil, curl_args)
 	end
@@ -1479,6 +1483,7 @@ function to_download(app_name, url, size, task_id, keep_files)
 	local gh_proxy = uci_get_c("@global_app[0]", "gh_proxy_url") or ""
 	local return_code, result
 	if gh_proxy ~= "" then
+		if gh_proxy:sub(-1) ~= "/" then gh_proxy = gh_proxy .. "/" end
 		url = gh_proxy .. url
 		return_code, result = curl_direct(url, tmp_file, _curl_args)
 	else
