@@ -1866,7 +1866,7 @@ local function processData(szType, content, add_mode, group, sub_cfg)
 		local public_key = params.publickey or params['public-key'] or params.public_key
 		local warp = public_key and public_key ~= ""
 		local alpn = params.alpn or params.vhttp or params.network or "h3"
-		local use_xray = warp or alpn == "h2" or (params.fm and params.fm ~= "")
+		local use_xray = warp or alpn == "h2" or (params.fm and params.fm ~= "") or (params.xmux and params.xmux ~= "")
 		if (use_xray or sub_other_type == "xray") and has_xray then
 			result.type = "Xray"
 		elseif not use_xray and sub_other_type == "sing-box" and has_singbox then
@@ -1881,6 +1881,9 @@ local function processData(szType, content, add_mode, group, sub_cfg)
 		result.username = not warp and UrlDecode((idx and auth:sub(1, idx - 1) or auth):gsub("%+", "%%2B")) or nil
 		result.password = not warp and idx and UrlDecode(auth:sub(idx + 1):gsub("%+", "%%2B")) or nil
 		result.masque_path = params.path
+		if result.type == "Xray" then
+			result.masque_xmux_connections = params.xmux
+		end
 		result.tls_serverName = params.sni
 		result.tls_pinSHA256 = params.pcs
 		if params.ech and params.ech ~= "" then
@@ -2352,7 +2355,12 @@ local function get_node_fingerprint(node_list)
 			node.xhttp_path or "",
 			node.grpc_serviceName or "",
 			node.flow or "",
-			node.fingerprint or ""
+			node.fingerprint or "",
+			-- 节点域名解析策略会写入 outbound（util_sing-box/util_xray 的 domain_resolver），
+			-- 属于实际出站配置而非展示元数据，必须参与指纹比对
+			node.domain_resolver or "",
+			node.domain_resolver_dns or "",
+			node.domain_resolver_dns_https or ""
 		}
 		-- 清洗 remarks 中的动态流量与日期信息后参与指纹
 		local clean_remarks = (node.remarks or ""):gsub("%s+", "")
