@@ -44,6 +44,30 @@
           "mosdns"
         ]
       },
+      "openwrt-passwall-packages": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
+        "branch": null,
+        "commit": "aa4d4d7cc8b3e3dc954abbe736c07dc51080a35d",
+        "dirs": [
+          "chinadns-ng",
+          "dns2socks",
+          "geoview",
+          "hysteria",
+          "ipt2socks",
+          "microsocks",
+          "naiveproxy",
+          "shadow-tls",
+          "shadowsocks-rust",
+          "shadowsocksr-libev",
+          "simple-obfs",
+          "sing-box",
+          "tcping",
+          "v2ray-geodata",
+          "v2ray-plugin",
+          "xray-core",
+          "xray-plugin"
+        ]
+      },
       "luci-app-passwall": {
         "repo": "https://github.com/solarflows/openwrt-passwall",
         "branch": "custom",
@@ -95,14 +119,6 @@
           "luci-app-ddnsto"
         ]
       },
-      "smartdns": {
-        "repo": "https://github.com/pymumu/openwrt-smartdns",
-        "branch": null,
-        "commit": "9dce49aaf96fcff61a1901b7a28cf904c452967c",
-        "dirs": [
-          "smartdns"
-        ]
-      },
       "luci-app-smartdns": {
         "repo": "https://github.com/pymumu/luci-app-smartdns",
         "branch": "master",
@@ -135,34 +151,10 @@
           "luci-app-zerotier"
         ]
       },
-      "openwrt-passwall-packages": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
-        "branch": null,
-        "commit": "aa4d4d7cc8b3e3dc954abbe736c07dc51080a35d",
-        "dirs": [
-          "chinadns-ng",
-          "dns2socks",
-          "geoview",
-          "hysteria",
-          "ipt2socks",
-          "microsocks",
-          "naiveproxy",
-          "shadow-tls",
-          "shadowsocks-rust",
-          "shadowsocksr-libev",
-          "simple-obfs",
-          "sing-box",
-          "tcping",
-          "v2ray-geodata",
-          "v2ray-plugin",
-          "xray-core",
-          "xray-plugin"
-        ]
-      },
       "luci-app-passwall2": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
         "branch": null,
-        "commit": "6c119265481f9b4ab8c1857b8c077422275860e5",
+        "commit": "16297c037ff35ef8e3e2295aafeb33276234c383",
         "dirs": [
           "luci-app-passwall2"
         ]
@@ -170,15 +162,23 @@
       "tailscale": {
         "repo": "https://github.com/openwrt/packages/",
         "branch": null,
-        "commit": "2404ffb92ef3bc0aee45b434369a4a686f2a3af4",
+        "commit": "0db4383fdf03e5fbf7a95127aa673b37d792ed44",
         "dirs": [
           "tailscale"
+        ]
+      },
+      "smartdns": {
+        "repo": "https://github.com/pymumu/openwrt-smartdns",
+        "branch": null,
+        "commit": "042b38df8e1291a1f61c951916ba26b03a381269",
+        "dirs": [
+          "smartdns"
         ]
       },
       "zerotier": {
         "repo": "https://github.com/coolsnowwolf/packages",
         "branch": null,
-        "commit": "8c2a2b886f01625ba320abdb65d5bb19f4628e15",
+        "commit": "a05dc0e069ff6b329109b0bd1298bc104cdf97a8",
         "dirs": [
           "zerotier"
         ]
