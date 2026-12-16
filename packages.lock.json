@@ -9,6 +9,14 @@
           "luci-theme-argon"
         ]
       },
+      "cdnspeedtest": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
+        "dirs": [
+          "cdnspeedtest"
+        ]
+      },
       "luci-app-dnsfilter": {
         "repo": "https://github.com/kiddin9/luci-app-dnsfilter",
         "branch": null,
@@ -36,36 +44,12 @@
           "mosdns"
         ]
       },
-      "openwrt-passwall-packages": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
-        "branch": null,
-        "commit": "c3dc849a9ed30c0620dc0f27d14f7d15c3e449c7",
+      "luci-app-passwall": {
+        "repo": "https://github.com/solarflows/openwrt-passwall",
+        "branch": "custom",
+        "commit": "e526968b5104da300645d7e9e22553ac900e205e",
         "dirs": [
-          "chinadns-ng",
-          "dns2socks",
-          "geoview",
-          "hysteria",
-          "ipt2socks",
-          "microsocks",
-          "naiveproxy",
-          "shadow-tls",
-          "shadowsocks-rust",
-          "shadowsocksr-libev",
-          "simple-obfs",
-          "sing-box",
-          "tcping",
-          "v2ray-geodata",
-          "v2ray-plugin",
-          "xray-core",
-          "xray-plugin"
-        ]
-      },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
-        "branch": null,
-        "commit": "f1d6aab0065cb8787d35b3a4aa3e428cea0a99a0",
-        "dirs": [
-          "luci-app-passwall2"
+          "luci-app-passwall"
         ]
       },
       "luci-app-wechatpush": {
@@ -86,12 +70,29 @@
           "wrtbwmon"
         ]
       },
+      "arp-scan": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
+        "dirs": [
+          "arp-scan"
+        ]
+      },
       "luci-app-cloudflarespeedtest": {
         "repo": "https://github.com/stevenjoezhang/luci-app-cloudflarespeedtest",
         "branch": null,
         "commit": "3e1973406f4ea00b8e4120160ed4acae82fd0d0d",
         "dirs": [
           "luci-app-cloudflarespeedtest"
+        ]
+      },
+      "luci-app-ddnsto": {
+        "repo": "https://github.com/linkease/ddnsto-openwrt-package",
+        "branch": null,
+        "commit": "85334210cd831dea0bc79570998c123335e3fd7c",
+        "dirs": [
+          "ddnsto",
+          "luci-app-ddnsto"
         ]
       },
       "smartdns": {
@@ -134,51 +135,50 @@
           "luci-app-zerotier"
         ]
       },
-      "cdnspeedtest": {
-        "repo": "https://github.com/immortalwrt/packages",
+      "openwrt-passwall-packages": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
         "branch": null,
-        "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
+        "commit": "aa4d4d7cc8b3e3dc954abbe736c07dc51080a35d",
         "dirs": [
-          "cdnspeedtest"
+          "chinadns-ng",
+          "dns2socks",
+          "geoview",
+          "hysteria",
+          "ipt2socks",
+          "microsocks",
+          "naiveproxy",
+          "shadow-tls",
+          "shadowsocks-rust",
+          "shadowsocksr-libev",
+          "simple-obfs",
+          "sing-box",
+          "tcping",
+          "v2ray-geodata",
+          "v2ray-plugin",
+          "xray-core",
+          "xray-plugin"
         ]
       },
-      "luci-app-passwall": {
-        "repo": "https://github.com/solarflows/openwrt-passwall",
-        "branch": "custom",
-        "commit": "e526968b5104da300645d7e9e22553ac900e205e",
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "6c119265481f9b4ab8c1857b8c077422275860e5",
         "dirs": [
-          "luci-app-passwall"
+          "luci-app-passwall2"
         ]
       },
       "tailscale": {
         "repo": "https://github.com/openwrt/packages/",
         "branch": null,
-        "commit": "c09585ff96dd0334e9346bdb376c9128d730b5ab",
+        "commit": "2404ffb92ef3bc0aee45b434369a4a686f2a3af4",
         "dirs": [
           "tailscale"
-        ]
-      },
-      "arp-scan": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
-        "dirs": [
-          "arp-scan"
-        ]
-      },
-      "luci-app-ddnsto": {
-        "repo": "https://github.com/linkease/ddnsto-openwrt-package",
-        "branch": null,
-        "commit": "85334210cd831dea0bc79570998c123335e3fd7c",
-        "dirs": [
-          "ddnsto",
-          "luci-app-ddnsto"
         ]
       },
       "zerotier": {
         "repo": "https://github.com/coolsnowwolf/packages",
         "branch": null,
-        "commit": "e8415a246fc3e22dd2d1fe84f7c7edf86354bb4f",
+        "commit": "8c2a2b886f01625ba320abdb65d5bb19f4628e15",
         "dirs": [
           "zerotier"
         ]
