@@ -76,6 +76,14 @@
           "luci-app-passwall"
         ]
       },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "16297c037ff35ef8e3e2295aafeb33276234c383",
+        "dirs": [
+          "luci-app-passwall2"
+        ]
+      },
       "luci-app-wechatpush": {
         "repo": "https://github.com/tty228/luci-app-wechatpush",
         "branch": null,
@@ -119,6 +127,14 @@
           "luci-app-ddnsto"
         ]
       },
+      "smartdns": {
+        "repo": "https://github.com/pymumu/openwrt-smartdns",
+        "branch": null,
+        "commit": "042b38df8e1291a1f61c951916ba26b03a381269",
+        "dirs": [
+          "smartdns"
+        ]
+      },
       "luci-app-smartdns": {
         "repo": "https://github.com/pymumu/luci-app-smartdns",
         "branch": "master",
@@ -143,6 +159,14 @@
           "luci-app-argon-config"
         ]
       },
+      "zerotier": {
+        "repo": "https://github.com/coolsnowwolf/packages",
+        "branch": null,
+        "commit": "a05dc0e069ff6b329109b0bd1298bc104cdf97a8",
+        "dirs": [
+          "zerotier"
+        ]
+      },
       "luci-app-zerotier": {
         "repo": "https://github.com/zhengmz/luci-app-zerotier",
         "branch": null,
@@ -151,36 +175,12 @@
           "luci-app-zerotier"
         ]
       },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
-        "branch": null,
-        "commit": "16297c037ff35ef8e3e2295aafeb33276234c383",
-        "dirs": [
-          "luci-app-passwall2"
-        ]
-      },
       "tailscale": {
         "repo": "https://github.com/openwrt/packages/",
         "branch": null,
-        "commit": "0db4383fdf03e5fbf7a95127aa673b37d792ed44",
+        "commit": "1125e74643382394956346e956ae8b6bb33dcae1",
         "dirs": [
           "tailscale"
-        ]
-      },
-      "smartdns": {
-        "repo": "https://github.com/pymumu/openwrt-smartdns",
-        "branch": null,
-        "commit": "042b38df8e1291a1f61c951916ba26b03a381269",
-        "dirs": [
-          "smartdns"
-        ]
-      },
-      "zerotier": {
-        "repo": "https://github.com/coolsnowwolf/packages",
-        "branch": null,
-        "commit": "a05dc0e069ff6b329109b0bd1298bc104cdf97a8",
-        "dirs": [
-          "zerotier"
         ]
       }
     }
