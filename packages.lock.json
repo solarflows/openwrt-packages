@@ -60,6 +60,14 @@
           "luci-app-passwall"
         ]
       },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "16297c037ff35ef8e3e2295aafeb33276234c383",
+        "dirs": [
+          "luci-app-passwall2"
+        ]
+      },
       "luci-app-cloudflarespeedtest": {
         "repo": "https://github.com/stevenjoezhang/luci-app-cloudflarespeedtest",
         "branch": null,
@@ -75,6 +83,14 @@
         "dirs": [
           "ddnsto",
           "luci-app-ddnsto"
+        ]
+      },
+      "smartdns": {
+        "repo": "https://github.com/pymumu/openwrt-smartdns",
+        "branch": null,
+        "commit": "042b38df8e1291a1f61c951916ba26b03a381269",
+        "dirs": [
+          "smartdns"
         ]
       },
       "luci-app-smartdns": {
@@ -109,6 +125,14 @@
           "luci-app-podman"
         ]
       },
+      "luci-theme-argon": {
+        "repo": "https://github.com/jerrykuku/luci-theme-argon",
+        "branch": null,
+        "commit": "0968f7ab22571b45ab28b3950b566740dc303062",
+        "dirs": [
+          "luci-theme-argon"
+        ]
+      },
       "luci-theme-aurora": {
         "repo": "https://github.com/eamonxg/luci-theme-aurora",
         "branch": null,
@@ -132,30 +156,6 @@
         "dirs": [
           "luci-app-zapret2",
           "zapret2"
-        ]
-      },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
-        "branch": null,
-        "commit": "16297c037ff35ef8e3e2295aafeb33276234c383",
-        "dirs": [
-          "luci-app-passwall2"
-        ]
-      },
-      "smartdns": {
-        "repo": "https://github.com/pymumu/openwrt-smartdns",
-        "branch": null,
-        "commit": "042b38df8e1291a1f61c951916ba26b03a381269",
-        "dirs": [
-          "smartdns"
-        ]
-      },
-      "luci-theme-argon": {
-        "repo": "https://github.com/jerrykuku/luci-theme-argon",
-        "branch": null,
-        "commit": "0968f7ab22571b45ab28b3950b566740dc303062",
-        "dirs": [
-          "luci-theme-argon"
         ]
       }
     }
