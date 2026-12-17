@@ -41,8 +41,8 @@ git clone -b <branch> https://github.com/solarflows/openwrt-packages.git package
 | `luci-app-ddnsto` | luci-app-ddnsto | [linkease/ddnsto-openwrt-package](https://github.com/linkease/ddnsto-openwrt-package) ([`8533421`](https://github.com/linkease/ddnsto-openwrt-package/commit/85334210cd831dea0bc79570998c123335e3fd7c)) | `mt798x`, `qualcommax` |
 | `luci-app-dnsfilter` | dnsfilter 基于dnsmasq的去广告程序 | [kiddin9/luci-app-dnsfilter](https://github.com/kiddin9/luci-app-dnsfilter) ([`3a49542`](https://github.com/kiddin9/luci-app-dnsfilter/commit/3a49542e566d8a95cb81b664a05aae29e1f534cf)) | `main`, `mt798x`, `qualcommax`, `qt6` |
 | `luci-app-passwall` | luci-app-passwall | [solarflows/openwrt-passwall](https://github.com/solarflows/openwrt-passwall) ([`e526968`](https://github.com/solarflows/openwrt-passwall/commit/e526968b5104da300645d7e9e22553ac900e205e)) | `main`, `mt798x`, `qualcommax`, `qt6` |
-| `luci-app-passwall2` | 规范化 PKG_RELEASE: 统一 release 为整数规范 | [Openwrt-Passwall/openwrt-passwall2](https://github.com/Openwrt-Passwall/openwrt-passwall2) ([`16297c0`](https://github.com/Openwrt-Passwall/openwrt-passwall2/commit/16297c037ff35ef8e3e2295aafeb33276234c383)) | `main`, `mt798x`, `qualcommax`, `qt6` |
-| `luci-app-smartdns` | SmartDNS | [pymumu/luci-app-smartdns](https://github.com/pymumu/luci-app-smartdns) ([`8f0c702`](https://github.com/pymumu/luci-app-smartdns/commit/8f0c70281189fbdc1cd102bc134c1f6cac3a4640)) | `mt798x`, `qualcommax` |
+| `luci-app-passwall2` | 规范化 PKG_RELEASE: 统一 release 为整数规范 | [Openwrt-Passwall/openwrt-passwall2](https://github.com/Openwrt-Passwall/openwrt-passwall2) ([`87f4211`](https://github.com/Openwrt-Passwall/openwrt-passwall2/commit/87f42114d0e04cfe04a85c8aa346325c13d9755b)) | `main`, `mt798x`, `qualcommax`, `qt6` |
+| `luci-app-smartdns` | SmartDNS | [pymumu/luci-app-smartdns](https://github.com/pymumu/luci-app-smartdns) ([`b98e238`](https://github.com/pymumu/luci-app-smartdns/commit/b98e23898f0d8b4432ae6a0a79e26ecc9b3ed555)) | `mt798x`, `qualcommax` |
 | `luci-app-taskplan` | TaskPlan 定时任务计划管理器 | [sirpdboy/luci-app-taskplan](https://github.com/sirpdboy/luci-app-taskplan) ([`babd67a`](https://github.com/sirpdboy/luci-app-taskplan/commit/babd67a496a592ad9bd625fbc08db804cff45ab9)) | `mt798x`, `qualcommax` |
 | `luci-app-wechatpush` | wechatpush 全能推送 | [tty228/luci-app-wechatpush](https://github.com/tty228/luci-app-wechatpush) ([`e7d4d49`](https://github.com/tty228/luci-app-wechatpush/commit/e7d4d49b14f3755039cc236130afa7cfc65b1e09)) | `main`, `mt798x` |
 | `luci-app-zerotier` | luci-app-zerotier | [zhengmz/luci-app-zerotier](https://github.com/zhengmz/luci-app-zerotier) ([`e35ead5`](https://github.com/zhengmz/luci-app-zerotier/commit/e35ead533d78f58203126693accd04f0d83c7f4b)) | `mt798x` |
@@ -50,9 +50,9 @@ git clone -b <branch> https://github.com/solarflows/openwrt-packages.git package
 | `lucky` | lucky 大吉多种功能结合体 | [gdy666/luci-app-lucky](https://github.com/gdy666/luci-app-lucky) ([`6a45642`](https://github.com/gdy666/luci-app-lucky/commit/6a45642e369c70d8eb4ecb7aba092e2787d42dfb)) | `main`, `mt798x`, `qualcommax` |
 | `openwrt-passwall-packages` | PassWall1&2 科学上网 | [Openwrt-Passwall/openwrt-passwall-packages](https://github.com/Openwrt-Passwall/openwrt-passwall-packages) ([`aa4d4d7`](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/commit/aa4d4d7cc8b3e3dc954abbe736c07dc51080a35d)) | `main`, `mt798x`, `qualcommax`, `qt6` |
 | `smartdns` | SmartDNS | [pymumu/openwrt-smartdns](https://github.com/pymumu/openwrt-smartdns) ([`042b38d`](https://github.com/pymumu/openwrt-smartdns/commit/042b38df8e1291a1f61c951916ba26b03a381269)) | `mt798x`, `qualcommax` |
-| `tailscale` | tailscale | [openwrt/packages/](https://github.com/openwrt/packages/) ([`1125e74`](https://github.com/openwrt/packages//commit/1125e74643382394956346e956ae8b6bb33dcae1)) | `mt798x` |
-| `wrtbwmon` | wrtbwmon | [padavanonly/immortalwrt-mt798x-24.10](https://github.com/padavanonly/immortalwrt-mt798x-24.10) ([`c7b9308`](https://github.com/padavanonly/immortalwrt-mt798x-24.10/commit/c7b9308b29a040cf6b17dffdbce83848107553d2)) | `mt798x` |
-| `zerotier` | ZeroTier | [coolsnowwolf/packages](https://github.com/coolsnowwolf/packages) ([`a05dc0e`](https://github.com/coolsnowwolf/packages/commit/a05dc0e069ff6b329109b0bd1298bc104cdf97a8)) | `mt798x` |
+| `tailscale` | tailscale | [openwrt/packages/](https://github.com/openwrt/packages/) ([`ad7382f`](https://github.com/openwrt/packages//commit/ad7382fb0d891ab9e51252319ec950157df176b0)) | `mt798x` |
+| `wrtbwmon` | wrtbwmon | [padavanonly/immortalwrt-mt798x-24.10](https://github.com/padavanonly/immortalwrt-mt798x-24.10) ([`c377f2a`](https://github.com/padavanonly/immortalwrt-mt798x-24.10/commit/c377f2a9263b499a6656a290481e19a9824629ea)) | `mt798x` |
+| `zerotier` | ZeroTier | [coolsnowwolf/packages](https://github.com/coolsnowwolf/packages) ([`cf59974`](https://github.com/coolsnowwolf/packages/commit/cf59974f6738b57b5db8b6e398e879675f28c4bf)) | `mt798x` |
 
 > 📌 仅列出各分支中实际采集的插件，已注释/归档的不在此列。
 
@@ -60,7 +60,7 @@ git clone -b <branch> https://github.com/solarflows/openwrt-packages.git package
 
 插件每 **12 小时** 自动更新一次（北京时间 0:00 和 12:00）。
 
-**最近更新**: 2026-12-17 04:25
+**最近更新**: 2026-12-17 17:34
 
 ## 🙏 致谢
 

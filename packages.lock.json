@@ -76,30 +76,12 @@
           "luci-app-passwall"
         ]
       },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
-        "branch": null,
-        "commit": "16297c037ff35ef8e3e2295aafeb33276234c383",
-        "dirs": [
-          "luci-app-passwall2"
-        ]
-      },
       "luci-app-wechatpush": {
         "repo": "https://github.com/tty228/luci-app-wechatpush",
         "branch": null,
         "commit": "e7d4d49b14f3755039cc236130afa7cfc65b1e09",
         "dirs": [
           "luci-app-wechatpush"
-        ]
-      },
-      "wrtbwmon": {
-        "repo": "https://github.com/padavanonly/immortalwrt-mt798x-24.10",
-        "branch": null,
-        "commit": "c7b9308b29a040cf6b17dffdbce83848107553d2",
-        "dirs": [
-          "luci-app-mwan3helper-chinaroute",
-          "luci-app-wrtbwmon",
-          "wrtbwmon"
         ]
       },
       "arp-scan": {
@@ -135,14 +117,6 @@
           "smartdns"
         ]
       },
-      "luci-app-smartdns": {
-        "repo": "https://github.com/pymumu/luci-app-smartdns",
-        "branch": "master",
-        "commit": "8f0c70281189fbdc1cd102bc134c1f6cac3a4640",
-        "dirs": [
-          "luci-app-smartdns"
-        ]
-      },
       "luci-app-taskplan": {
         "repo": "https://github.com/sirpdboy/luci-app-taskplan",
         "branch": null,
@@ -159,14 +133,6 @@
           "luci-app-argon-config"
         ]
       },
-      "zerotier": {
-        "repo": "https://github.com/coolsnowwolf/packages",
-        "branch": null,
-        "commit": "a05dc0e069ff6b329109b0bd1298bc104cdf97a8",
-        "dirs": [
-          "zerotier"
-        ]
-      },
       "luci-app-zerotier": {
         "repo": "https://github.com/zhengmz/luci-app-zerotier",
         "branch": null,
@@ -175,12 +141,46 @@
           "luci-app-zerotier"
         ]
       },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "87f42114d0e04cfe04a85c8aa346325c13d9755b",
+        "dirs": [
+          "luci-app-passwall2"
+        ]
+      },
       "tailscale": {
         "repo": "https://github.com/openwrt/packages/",
         "branch": null,
-        "commit": "1125e74643382394956346e956ae8b6bb33dcae1",
+        "commit": "ad7382fb0d891ab9e51252319ec950157df176b0",
         "dirs": [
           "tailscale"
+        ]
+      },
+      "wrtbwmon": {
+        "repo": "https://github.com/padavanonly/immortalwrt-mt798x-24.10",
+        "branch": null,
+        "commit": "c377f2a9263b499a6656a290481e19a9824629ea",
+        "dirs": [
+          "luci-app-mwan3helper-chinaroute",
+          "luci-app-wrtbwmon",
+          "wrtbwmon"
+        ]
+      },
+      "luci-app-smartdns": {
+        "repo": "https://github.com/pymumu/luci-app-smartdns",
+        "branch": "master",
+        "commit": "b98e23898f0d8b4432ae6a0a79e26ecc9b3ed555",
+        "dirs": [
+          "luci-app-smartdns"
+        ]
+      },
+      "zerotier": {
+        "repo": "https://github.com/coolsnowwolf/packages",
+        "branch": null,
+        "commit": "cf59974f6738b57b5db8b6e398e879675f28c4bf",
+        "dirs": [
+          "zerotier"
         ]
       }
     }
