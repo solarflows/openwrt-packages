@@ -92,6 +92,14 @@
           "luci-app-wechatpush"
         ]
       },
+      "tailscale": {
+        "repo": "https://github.com/openwrt/packages/",
+        "branch": null,
+        "commit": "e44b2171cf789ca2ae85cb9df3ddfaaee8851eb8",
+        "dirs": [
+          "tailscale"
+        ]
+      },
       "wrtbwmon": {
         "repo": "https://github.com/padavanonly/immortalwrt-mt798x-24.10",
         "branch": null,
@@ -173,14 +181,6 @@
         "commit": "e35ead533d78f58203126693accd04f0d83c7f4b",
         "dirs": [
           "luci-app-zerotier"
-        ]
-      },
-      "tailscale": {
-        "repo": "https://github.com/openwrt/packages/",
-        "branch": null,
-        "commit": "581b933afaa3da3819d1859b93f9f70aa49a0927",
-        "dirs": [
-          "tailscale"
         ]
       }
     }
