@@ -142,7 +142,7 @@
       "luci-app-control-guest-wifi": {
         "repo": "https://github.com/zxlhhyccc/bf-package-master",
         "branch": null,
-        "commit": "22c0b6681778d9950fa6db0d59d46579c2ae6e80",
+        "commit": "7ee8aa8198ce1f9477bafab5235edb29ec69e310",
         "dirs": [
           "luci-app-control-guest-wifi"
         ]
@@ -234,6 +234,14 @@
           "README.md",
           "iptvhelper",
           "luci-app-iptvhelper"
+        ]
+      },
+      "irqbalance": {
+        "repo": "https://github.com/openwrt/packages",
+        "branch": null,
+        "commit": "e44b2171cf789ca2ae85cb9df3ddfaaee8851eb8",
+        "dirs": [
+          "irqbalance"
         ]
       },
       "libtorrent-rasterbar": {
@@ -419,10 +427,12 @@
           "ipt2socks",
           "microsocks",
           "naiveproxy",
+          "shadow-tls",
           "shadowsocks-rust",
           "shadowsocksr-libev",
           "simple-obfs",
           "sing-box",
+          "smartdns",
           "tcping",
           "v2ray-geodata",
           "v2ray-plugin",
@@ -655,14 +665,6 @@
         "commit": "8c07230988eb85f373e35313a2f194e7862f233a",
         "dirs": [
           "luci-app-pushbot"
-        ]
-      },
-      "irqbalance": {
-        "repo": "https://github.com/openwrt/packages",
-        "branch": null,
-        "commit": "581b933afaa3da3819d1859b93f9f70aa49a0927",
-        "dirs": [
-          "irqbalance"
         ]
       }
     }
