@@ -236,14 +236,6 @@
           "luci-app-iptvhelper"
         ]
       },
-      "irqbalance": {
-        "repo": "https://github.com/openwrt/packages",
-        "branch": null,
-        "commit": "e44b2171cf789ca2ae85cb9df3ddfaaee8851eb8",
-        "dirs": [
-          "irqbalance"
-        ]
-      },
       "libtorrent-rasterbar": {
         "repo": "https://github.com/immortalwrt/packages",
         "branch": null,
@@ -665,6 +657,14 @@
         "commit": "8c07230988eb85f373e35313a2f194e7862f233a",
         "dirs": [
           "luci-app-pushbot"
+        ]
+      },
+      "irqbalance": {
+        "repo": "https://github.com/openwrt/packages",
+        "branch": null,
+        "commit": "b772122b36b088ac7fcd157201d79b0e9c1c83b8",
+        "dirs": [
+          "irqbalance"
         ]
       }
     }
