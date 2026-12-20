@@ -92,14 +92,6 @@
           "luci-app-wechatpush"
         ]
       },
-      "tailscale": {
-        "repo": "https://github.com/openwrt/packages/",
-        "branch": null,
-        "commit": "e44b2171cf789ca2ae85cb9df3ddfaaee8851eb8",
-        "dirs": [
-          "tailscale"
-        ]
-      },
       "wrtbwmon": {
         "repo": "https://github.com/padavanonly/immortalwrt-mt798x-24.10",
         "branch": null,
@@ -167,20 +159,28 @@
           "luci-app-argon-config"
         ]
       },
-      "zerotier": {
-        "repo": "https://github.com/coolsnowwolf/packages",
-        "branch": null,
-        "commit": "96f770111db45309b676bfb672a780ec95ef7091",
-        "dirs": [
-          "zerotier"
-        ]
-      },
       "luci-app-zerotier": {
         "repo": "https://github.com/zhengmz/luci-app-zerotier",
         "branch": null,
         "commit": "e35ead533d78f58203126693accd04f0d83c7f4b",
         "dirs": [
           "luci-app-zerotier"
+        ]
+      },
+      "tailscale": {
+        "repo": "https://github.com/openwrt/packages/",
+        "branch": null,
+        "commit": "b772122b36b088ac7fcd157201d79b0e9c1c83b8",
+        "dirs": [
+          "tailscale"
+        ]
+      },
+      "zerotier": {
+        "repo": "https://github.com/coolsnowwolf/packages",
+        "branch": null,
+        "commit": "aee39188ccfcf997dba0fd46b66fda0186f139aa",
+        "dirs": [
+          "zerotier"
         ]
       }
     }
