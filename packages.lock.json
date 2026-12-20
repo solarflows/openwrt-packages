@@ -76,14 +76,6 @@
           "luci-app-passwall"
         ]
       },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
-        "branch": null,
-        "commit": "b479773f5cf9ecea2e7d70d24cb016ce57192446",
-        "dirs": [
-          "luci-app-passwall2"
-        ]
-      },
       "luci-app-wechatpush": {
         "repo": "https://github.com/tty228/luci-app-wechatpush",
         "branch": null,
@@ -159,6 +151,14 @@
           "luci-app-argon-config"
         ]
       },
+      "zerotier": {
+        "repo": "https://github.com/coolsnowwolf/packages",
+        "branch": null,
+        "commit": "aee39188ccfcf997dba0fd46b66fda0186f139aa",
+        "dirs": [
+          "zerotier"
+        ]
+      },
       "luci-app-zerotier": {
         "repo": "https://github.com/zhengmz/luci-app-zerotier",
         "branch": null,
@@ -167,20 +167,20 @@
           "luci-app-zerotier"
         ]
       },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "5f3a8d7536e8acaababf856ed237cffbae52af1f",
+        "dirs": [
+          "luci-app-passwall2"
+        ]
+      },
       "tailscale": {
         "repo": "https://github.com/openwrt/packages/",
         "branch": null,
-        "commit": "b772122b36b088ac7fcd157201d79b0e9c1c83b8",
+        "commit": "caaec54f179b4108f8074598cbab065683e53b82",
         "dirs": [
           "tailscale"
-        ]
-      },
-      "zerotier": {
-        "repo": "https://github.com/coolsnowwolf/packages",
-        "branch": null,
-        "commit": "aee39188ccfcf997dba0fd46b66fda0186f139aa",
-        "dirs": [
-          "zerotier"
         ]
       }
     }
