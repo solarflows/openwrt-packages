@@ -123,6 +123,15 @@
           "luci-app-advanced"
         ]
       },
+      "airconnect": {
+        "repo": "https://github.com/sbwml/luci-app-airconnect",
+        "branch": null,
+        "commit": "d6b0394023ba9df84612281480add8fad2ca7025",
+        "dirs": [
+          "airconnect",
+          "luci-app-airconnect"
+        ]
+      },
       "luci-app-amlogic": {
         "repo": "https://github.com/ophub/luci-app-amlogic",
         "branch": null,
@@ -282,6 +291,17 @@
         "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
         "dirs": [
           "libtorrent-rasterbar"
+        ]
+      },
+      "istore": {
+        "repo": "https://github.com/linkease/istore",
+        "branch": null,
+        "commit": "29bc4bd69ba544a5443ef1b646bd3e9b285145c3",
+        "dirs": [
+          "luci-app-store",
+          "luci-lib-taskd",
+          "luci-lib-xterm",
+          "taskd"
         ]
       },
       "nas-packages-luci": {
@@ -478,6 +498,14 @@
           "luci-app-passwall"
         ]
       },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "5f3a8d7536e8acaababf856ed237cffbae52af1f",
+        "dirs": [
+          "luci-app-passwall2"
+        ]
+      },
       "pikpak-webdav": {
         "repo": "https://github.com/ykxVK8yL5L/pikpak-webdav",
         "branch": null,
@@ -649,40 +677,12 @@
           "xmurp-ua"
         ]
       },
-      "airconnect": {
-        "repo": "https://github.com/sbwml/luci-app-airconnect",
-        "branch": null,
-        "commit": "d6b0394023ba9df84612281480add8fad2ca7025",
-        "dirs": [
-          "airconnect",
-          "luci-app-airconnect"
-        ]
-      },
       "irqbalance": {
         "repo": "https://github.com/openwrt/packages",
         "branch": null,
-        "commit": "caaec54f179b4108f8074598cbab065683e53b82",
+        "commit": "d8be63e2a51dd803886486011e8b2a98a50c4c6a",
         "dirs": [
           "irqbalance"
-        ]
-      },
-      "istore": {
-        "repo": "https://github.com/linkease/istore",
-        "branch": null,
-        "commit": "29bc4bd69ba544a5443ef1b646bd3e9b285145c3",
-        "dirs": [
-          "luci-app-store",
-          "luci-lib-taskd",
-          "luci-lib-xterm",
-          "taskd"
-        ]
-      },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
-        "branch": null,
-        "commit": "5f3a8d7536e8acaababf856ed237cffbae52af1f",
-        "dirs": [
-          "luci-app-passwall2"
         ]
       }
     }
