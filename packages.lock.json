@@ -285,31 +285,12 @@
           "luci-app-iptvhelper"
         ]
       },
-      "irqbalance": {
-        "repo": "https://github.com/openwrt/packages",
-        "branch": null,
-        "commit": "a5f51165695e871400e9c436d97facd8d19137a5",
-        "dirs": [
-          "irqbalance"
-        ]
-      },
       "libtorrent-rasterbar": {
         "repo": "https://github.com/immortalwrt/packages",
         "branch": null,
         "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
         "dirs": [
           "libtorrent-rasterbar"
-        ]
-      },
-      "istore": {
-        "repo": "https://github.com/linkease/istore",
-        "branch": null,
-        "commit": "29bc4bd69ba544a5443ef1b646bd3e9b285145c3",
-        "dirs": [
-          "luci-app-store",
-          "luci-lib-taskd",
-          "luci-lib-xterm",
-          "taskd"
         ]
       },
       "nas-packages-luci": {
@@ -473,35 +454,20 @@
           "luci-app-openclash"
         ]
       },
-      "openwrt-passwall-packages": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
-        "branch": null,
-        "commit": "c64fa3fe4454989e709855d18fd2a4392351fdf5",
-        "dirs": [
-          "chinadns-ng",
-          "dns2socks",
-          "geoview",
-          "hysteria",
-          "ipt2socks",
-          "microsocks",
-          "naiveproxy",
-          "shadowsocks-rust",
-          "shadowsocksr-libev",
-          "simple-obfs",
-          "sing-box",
-          "tcping",
-          "v2ray-geodata",
-          "v2ray-plugin",
-          "xray-core",
-          "xray-plugin"
-        ]
-      },
       "luci-app-passwall": {
         "repo": "https://github.com/solarflows/openwrt-passwall",
         "branch": "custom",
         "commit": "e526968b5104da300645d7e9e22553ac900e205e",
         "dirs": [
           "luci-app-passwall"
+        ]
+      },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "432261c7dff230d48fcfea1ef403683278276b38",
+        "dirs": [
+          "luci-app-passwall2"
         ]
       },
       "pikpak-webdav": {
@@ -664,18 +630,52 @@
           "xmurp-ua"
         ]
       },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+      "irqbalance": {
+        "repo": "https://github.com/openwrt/packages",
         "branch": null,
-        "commit": "432261c7dff230d48fcfea1ef403683278276b38",
+        "commit": "9de29707275e26fc71398a63ca4761ee2e57c6e5",
         "dirs": [
-          "luci-app-passwall2"
+          "irqbalance"
+        ]
+      },
+      "istore": {
+        "repo": "https://github.com/linkease/istore",
+        "branch": null,
+        "commit": "326d21c5a9246f7828db4314349fb2483faf10b0",
+        "dirs": [
+          "luci-app-store",
+          "luci-lib-taskd",
+          "luci-lib-xterm",
+          "taskd"
+        ]
+      },
+      "openwrt-passwall-packages": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
+        "branch": null,
+        "commit": "2cf716e4682d31f7ec882c04a3f9bfcdcd6c9d8f",
+        "dirs": [
+          "chinadns-ng",
+          "dns2socks",
+          "geoview",
+          "hysteria",
+          "ipt2socks",
+          "microsocks",
+          "naiveproxy",
+          "shadowsocks-rust",
+          "shadowsocksr-libev",
+          "simple-obfs",
+          "sing-box",
+          "tcping",
+          "v2ray-geodata",
+          "v2ray-plugin",
+          "xray-core",
+          "xray-plugin"
         ]
       },
       "shadow-tls": {
         "repo": "https://github.com/fw876/helloworld",
         "branch": null,
-        "commit": "303aa92c42d0f3cfd7e1dece0e3d1a960e7b4629",
+        "commit": "adda7dd8d9bce4b9800db35998d91fcdce52d6ea",
         "dirs": [
           "lua-neturl",
           "luci-app-ssr-plus",
