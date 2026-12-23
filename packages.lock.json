@@ -266,14 +266,6 @@
           "luci-app-ikoolproxy"
         ]
       },
-      "luci-app-iperf": {
-        "repo": "https://github.com/Ysurac/openmptcprouter-feeds",
-        "branch": null,
-        "commit": "2b00d3e0c7eef0f4b5c7ab7be649ef28aaba9052",
-        "dirs": [
-          "luci-app-iperf"
-        ]
-      },
       "openwrt-iptvhelper": {
         "repo": "https://github.com/riverscn/openwrt-iptvhelper",
         "branch": null,
@@ -291,6 +283,17 @@
         "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
         "dirs": [
           "libtorrent-rasterbar"
+        ]
+      },
+      "istore": {
+        "repo": "https://github.com/linkease/istore",
+        "branch": null,
+        "commit": "326d21c5a9246f7828db4314349fb2483faf10b0",
+        "dirs": [
+          "luci-app-store",
+          "luci-lib-taskd",
+          "luci-lib-xterm",
+          "taskd"
         ]
       },
       "nas-packages-luci": {
@@ -454,6 +457,29 @@
           "luci-app-openclash"
         ]
       },
+      "openwrt-passwall-packages": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
+        "branch": null,
+        "commit": "2cf716e4682d31f7ec882c04a3f9bfcdcd6c9d8f",
+        "dirs": [
+          "chinadns-ng",
+          "dns2socks",
+          "geoview",
+          "hysteria",
+          "ipt2socks",
+          "microsocks",
+          "naiveproxy",
+          "shadowsocks-rust",
+          "shadowsocksr-libev",
+          "simple-obfs",
+          "sing-box",
+          "tcping",
+          "v2ray-geodata",
+          "v2ray-plugin",
+          "xray-core",
+          "xray-plugin"
+        ]
+      },
       "luci-app-passwall": {
         "repo": "https://github.com/solarflows/openwrt-passwall",
         "branch": "custom",
@@ -533,6 +559,17 @@
         "commit": "3ad0ae006d3ec96f4753bd9f8dffc7a0e2cb6d34",
         "dirs": [
           "sms-tool"
+        ]
+      },
+      "shadow-tls": {
+        "repo": "https://github.com/fw876/helloworld",
+        "branch": null,
+        "commit": "adda7dd8d9bce4b9800db35998d91fcdce52d6ea",
+        "dirs": [
+          "lua-neturl",
+          "luci-app-ssr-plus",
+          "redsocks2",
+          "shadow-tls"
         ]
       },
       "openwrt-subconverter": {
@@ -630,57 +667,20 @@
           "xmurp-ua"
         ]
       },
+      "luci-app-iperf": {
+        "repo": "https://github.com/Ysurac/openmptcprouter-feeds",
+        "branch": null,
+        "commit": "e0e6c5613e371aa3b8500f2d26a82a32b7fb3319",
+        "dirs": [
+          "luci-app-iperf"
+        ]
+      },
       "irqbalance": {
         "repo": "https://github.com/openwrt/packages",
         "branch": null,
-        "commit": "9de29707275e26fc71398a63ca4761ee2e57c6e5",
+        "commit": "dbd6a3adaf41ffd69cfb17f7427e10d5efd60e48",
         "dirs": [
           "irqbalance"
-        ]
-      },
-      "istore": {
-        "repo": "https://github.com/linkease/istore",
-        "branch": null,
-        "commit": "326d21c5a9246f7828db4314349fb2483faf10b0",
-        "dirs": [
-          "luci-app-store",
-          "luci-lib-taskd",
-          "luci-lib-xterm",
-          "taskd"
-        ]
-      },
-      "openwrt-passwall-packages": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
-        "branch": null,
-        "commit": "2cf716e4682d31f7ec882c04a3f9bfcdcd6c9d8f",
-        "dirs": [
-          "chinadns-ng",
-          "dns2socks",
-          "geoview",
-          "hysteria",
-          "ipt2socks",
-          "microsocks",
-          "naiveproxy",
-          "shadowsocks-rust",
-          "shadowsocksr-libev",
-          "simple-obfs",
-          "sing-box",
-          "tcping",
-          "v2ray-geodata",
-          "v2ray-plugin",
-          "xray-core",
-          "xray-plugin"
-        ]
-      },
-      "shadow-tls": {
-        "repo": "https://github.com/fw876/helloworld",
-        "branch": null,
-        "commit": "adda7dd8d9bce4b9800db35998d91fcdce52d6ea",
-        "dirs": [
-          "lua-neturl",
-          "luci-app-ssr-plus",
-          "redsocks2",
-          "shadow-tls"
         ]
       }
     }
