@@ -9,14 +9,6 @@
           "luci-theme-argon"
         ]
       },
-      "cdnspeedtest": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
-        "dirs": [
-          "cdnspeedtest"
-        ]
-      },
       "luci-app-dnsfilter": {
         "repo": "https://github.com/kiddin9/luci-app-dnsfilter",
         "branch": null,
@@ -44,44 +36,12 @@
           "mosdns"
         ]
       },
-      "openwrt-passwall-packages": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
-        "branch": null,
-        "commit": "2cf716e4682d31f7ec882c04a3f9bfcdcd6c9d8f",
-        "dirs": [
-          "chinadns-ng",
-          "dns2socks",
-          "geoview",
-          "hysteria",
-          "ipt2socks",
-          "microsocks",
-          "naiveproxy",
-          "shadow-tls",
-          "shadowsocks-rust",
-          "shadowsocksr-libev",
-          "simple-obfs",
-          "sing-box",
-          "tcping",
-          "v2ray-geodata",
-          "v2ray-plugin",
-          "xray-core",
-          "xray-plugin"
-        ]
-      },
       "luci-app-passwall": {
         "repo": "https://github.com/solarflows/openwrt-passwall",
         "branch": "custom",
         "commit": "e526968b5104da300645d7e9e22553ac900e205e",
         "dirs": [
           "luci-app-passwall"
-        ]
-      },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
-        "branch": null,
-        "commit": "432261c7dff230d48fcfea1ef403683278276b38",
-        "dirs": [
-          "luci-app-passwall2"
         ]
       },
       "luci-app-wechatpush": {
@@ -100,14 +60,6 @@
           "luci-app-mwan3helper-chinaroute",
           "luci-app-wrtbwmon",
           "wrtbwmon"
-        ]
-      },
-      "arp-scan": {
-        "repo": "https://github.com/immortalwrt/packages",
-        "branch": null,
-        "commit": "1b1c520da8b5249c6c902e42bf6685c21c5e4d55",
-        "dirs": [
-          "arp-scan"
         ]
       },
       "luci-app-cloudflarespeedtest": {
@@ -167,18 +119,66 @@
           "luci-app-zerotier"
         ]
       },
+      "cdnspeedtest": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "2ae29a3b91592a597af54299b48e99dd47d888fd",
+        "dirs": [
+          "cdnspeedtest"
+        ]
+      },
+      "openwrt-passwall-packages": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
+        "branch": null,
+        "commit": "2aa6a1db882bc0d3d00d2a74d39c343b4dbcebbe",
+        "dirs": [
+          "chinadns-ng",
+          "dns2socks",
+          "geoview",
+          "hysteria",
+          "ipt2socks",
+          "microsocks",
+          "naiveproxy",
+          "shadow-tls",
+          "shadowsocks-rust",
+          "shadowsocksr-libev",
+          "simple-obfs",
+          "sing-box",
+          "tcping",
+          "v2ray-geodata",
+          "v2ray-plugin",
+          "xray-core",
+          "xray-plugin"
+        ]
+      },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "0cfefe0a2a62ed9aba0215b2e087580810db3e20",
+        "dirs": [
+          "luci-app-passwall2"
+        ]
+      },
       "tailscale": {
         "repo": "https://github.com/openwrt/packages/",
         "branch": null,
-        "commit": "dbd6a3adaf41ffd69cfb17f7427e10d5efd60e48",
+        "commit": "9b12a1d210583f7356539ee98be55601422ef684",
         "dirs": [
           "tailscale"
+        ]
+      },
+      "arp-scan": {
+        "repo": "https://github.com/immortalwrt/packages",
+        "branch": null,
+        "commit": "2ae29a3b91592a597af54299b48e99dd47d888fd",
+        "dirs": [
+          "arp-scan"
         ]
       },
       "zerotier": {
         "repo": "https://github.com/coolsnowwolf/packages",
         "branch": null,
-        "commit": "bdc94ba3d954a9fd5602e428852421e4a4e8ae9d",
+        "commit": "1ff38d2fd08b2c24fbaf4ecf90b940f45967aeca",
         "dirs": [
           "zerotier"
         ]
