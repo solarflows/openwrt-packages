@@ -50,9 +50,9 @@ git clone -b <branch> https://github.com/solarflows/openwrt-packages.git package
 | `lucky` | lucky 大吉多种功能结合体 | [gdy666/luci-app-lucky](https://github.com/gdy666/luci-app-lucky) ([`6a45642`](https://github.com/gdy666/luci-app-lucky/commit/6a45642e369c70d8eb4ecb7aba092e2787d42dfb)) | `main`, `mt798x`, `qualcommax` |
 | `openwrt-passwall-packages` | PassWall1&2 科学上网 | [Openwrt-Passwall/openwrt-passwall-packages](https://github.com/Openwrt-Passwall/openwrt-passwall-packages) ([`2cf716e`](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/commit/2cf716e4682d31f7ec882c04a3f9bfcdcd6c9d8f)) | `main`, `mt798x`, `qualcommax`, `qt6` |
 | `smartdns` | SmartDNS | [pymumu/openwrt-smartdns](https://github.com/pymumu/openwrt-smartdns) ([`042b38d`](https://github.com/pymumu/openwrt-smartdns/commit/042b38df8e1291a1f61c951916ba26b03a381269)) | `mt798x`, `qualcommax` |
-| `tailscale` | tailscale | [openwrt/packages/](https://github.com/openwrt/packages/) ([`9de2970`](https://github.com/openwrt/packages//commit/9de29707275e26fc71398a63ca4761ee2e57c6e5)) | `mt798x` |
+| `tailscale` | tailscale | [openwrt/packages/](https://github.com/openwrt/packages/) ([`dbd6a3a`](https://github.com/openwrt/packages//commit/dbd6a3adaf41ffd69cfb17f7427e10d5efd60e48)) | `mt798x` |
 | `wrtbwmon` | wrtbwmon | [padavanonly/immortalwrt-mt798x-24.10](https://github.com/padavanonly/immortalwrt-mt798x-24.10) ([`c377f2a`](https://github.com/padavanonly/immortalwrt-mt798x-24.10/commit/c377f2a9263b499a6656a290481e19a9824629ea)) | `mt798x` |
-| `zerotier` | ZeroTier | [coolsnowwolf/packages](https://github.com/coolsnowwolf/packages) ([`05256f8`](https://github.com/coolsnowwolf/packages/commit/05256f8391cc23c87bffe89f57cd745bbf4dcf1f)) | `mt798x` |
+| `zerotier` | ZeroTier | [coolsnowwolf/packages](https://github.com/coolsnowwolf/packages) ([`bdc94ba`](https://github.com/coolsnowwolf/packages/commit/bdc94ba3d954a9fd5602e428852421e4a4e8ae9d)) | `mt798x` |
 
 > 📌 仅列出各分支中实际采集的插件，已注释/归档的不在此列。
 
@@ -60,7 +60,7 @@ git clone -b <branch> https://github.com/solarflows/openwrt-packages.git package
 
 插件每 **12 小时** 自动更新一次（北京时间 0:00 和 12:00）。
 
-**最近更新**: 2026-12-22 18:40
+**最近更新**: 2026-12-23 04:34
 
 ## 🙏 致谢
 
