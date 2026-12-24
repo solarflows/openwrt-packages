@@ -153,7 +153,7 @@
       "luci-app-passwall2": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
         "branch": null,
-        "commit": "54856294f61fae9bf7e8ae16d43db79a7cb5bd40",
+        "commit": "8181a27361fef65f28d59d6e1d31e02f24bbf9a3",
         "dirs": [
           "luci-app-passwall2"
         ]
