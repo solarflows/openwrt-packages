@@ -76,6 +76,14 @@
           "luci-app-passwall"
         ]
       },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "4764c7deee432aa5d649de5d28c9d4a6c55b0007",
+        "dirs": [
+          "luci-app-passwall2"
+        ]
+      },
       "luci-app-wechatpush": {
         "repo": "https://github.com/tty228/luci-app-wechatpush",
         "branch": null,
@@ -167,18 +175,10 @@
           "luci-app-zerotier"
         ]
       },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
-        "branch": null,
-        "commit": "4764c7deee432aa5d649de5d28c9d4a6c55b0007",
-        "dirs": [
-          "luci-app-passwall2"
-        ]
-      },
       "tailscale": {
         "repo": "https://github.com/openwrt/packages/",
         "branch": null,
-        "commit": "090ab23e6598b4d2ece7c32fc4935756bc5c8ba4",
+        "commit": "6660c30523693f7c229b70366b642b6d54fa2082",
         "dirs": [
           "tailscale"
         ]
