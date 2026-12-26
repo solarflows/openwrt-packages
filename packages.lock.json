@@ -236,6 +236,14 @@
           "luci-app-iptvhelper"
         ]
       },
+      "irqbalance": {
+        "repo": "https://github.com/openwrt/packages",
+        "branch": null,
+        "commit": "81c08af81174c47f83b7fbea98d3be93af2c9ab9",
+        "dirs": [
+          "irqbalance"
+        ]
+      },
       "libtorrent-rasterbar": {
         "repo": "https://github.com/immortalwrt/packages",
         "branch": null,
@@ -419,10 +427,12 @@
           "ipt2socks",
           "microsocks",
           "naiveproxy",
+          "shadow-tls",
           "shadowsocks-rust",
           "shadowsocksr-libev",
           "simple-obfs",
           "sing-box",
+          "smartdns",
           "tcping",
           "v2ray-geodata",
           "v2ray-plugin",
@@ -655,14 +665,6 @@
         "commit": "8c07230988eb85f373e35313a2f194e7862f233a",
         "dirs": [
           "luci-app-pushbot"
-        ]
-      },
-      "irqbalance": {
-        "repo": "https://github.com/openwrt/packages",
-        "branch": null,
-        "commit": "6660c30523693f7c229b70366b642b6d54fa2082",
-        "dirs": [
-          "irqbalance"
         ]
       }
     }
