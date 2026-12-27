@@ -28,38 +28,6 @@
           "mosdns"
         ]
       },
-      "openwrt-passwall-packages": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
-        "branch": null,
-        "commit": "41ad6296c9fc754d91d9859bed47f266241934b1",
-        "dirs": [
-          "chinadns-ng",
-          "dns2socks",
-          "geoview",
-          "hysteria",
-          "ipt2socks",
-          "microsocks",
-          "naiveproxy",
-          "shadow-tls",
-          "shadowsocks-rust",
-          "shadowsocksr-libev",
-          "simple-obfs",
-          "sing-box",
-          "tcping",
-          "v2ray-geodata",
-          "v2ray-plugin",
-          "xray-core",
-          "xray-plugin"
-        ]
-      },
-      "luci-app-passwall": {
-        "repo": "https://github.com/solarflows/openwrt-passwall",
-        "branch": "custom",
-        "commit": "a8e3c56fa6a91be86058d13b090cf4115b8acbdc",
-        "dirs": [
-          "luci-app-passwall"
-        ]
-      },
       "luci-app-cloudflarespeedtest": {
         "repo": "https://github.com/stevenjoezhang/luci-app-cloudflarespeedtest",
         "branch": null,
@@ -83,14 +51,6 @@
         "commit": "f0cdd98b1da2f4b5071216001c12aa9c1a33bb16",
         "dirs": [
           "smartdns"
-        ]
-      },
-      "luci-app-smartdns": {
-        "repo": "https://github.com/pymumu/luci-app-smartdns",
-        "branch": "master",
-        "commit": "b98e23898f0d8b4432ae6a0a79e26ecc9b3ed555",
-        "dirs": [
-          "luci-app-smartdns"
         ]
       },
       "luci-app-taskplan": {
@@ -150,12 +110,52 @@
           "zapret2"
         ]
       },
+      "openwrt-passwall-packages": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
+        "branch": null,
+        "commit": "d7933a0dec4007e09f1f0db4e902c3088c889ed7",
+        "dirs": [
+          "chinadns-ng",
+          "dns2socks",
+          "geoview",
+          "hysteria",
+          "ipt2socks",
+          "microsocks",
+          "naiveproxy",
+          "shadow-tls",
+          "shadowsocks-rust",
+          "shadowsocksr-libev",
+          "simple-obfs",
+          "sing-box",
+          "tcping",
+          "v2ray-geodata",
+          "v2ray-plugin",
+          "xray-core",
+          "xray-plugin"
+        ]
+      },
+      "luci-app-passwall": {
+        "repo": "https://github.com/solarflows/openwrt-passwall",
+        "branch": "custom",
+        "commit": "3dd0fa0c416788a7d9fcc904b7c02625eed8c3df",
+        "dirs": [
+          "luci-app-passwall"
+        ]
+      },
       "luci-app-passwall2": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
         "branch": null,
-        "commit": "f0c9c011643cd854702e3b910896d04212f5be27",
+        "commit": "2be9b99f68e5f749c80847e3bbc06e95a6826b24",
         "dirs": [
           "luci-app-passwall2"
+        ]
+      },
+      "luci-app-smartdns": {
+        "repo": "https://github.com/pymumu/luci-app-smartdns",
+        "branch": "master",
+        "commit": "3dd0be657962dcc41b05e5ff04a0963e664aba86",
+        "dirs": [
+          "luci-app-smartdns"
         ]
       }
     }
