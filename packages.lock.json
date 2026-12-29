@@ -139,14 +139,6 @@
           "luci-app-cloudflarespeedtest"
         ]
       },
-      "luci-app-control-guest-wifi": {
-        "repo": "https://github.com/zxlhhyccc/bf-package-master",
-        "branch": null,
-        "commit": "7ee8aa8198ce1f9477bafab5235edb29ec69e310",
-        "dirs": [
-          "luci-app-control-guest-wifi"
-        ]
-      },
       "luci-app-dnsfilter": {
         "repo": "https://github.com/kiddin9/luci-app-dnsfilter",
         "branch": null,
@@ -215,14 +207,6 @@
         "dirs": [
           "koolproxy",
           "luci-app-ikoolproxy"
-        ]
-      },
-      "luci-app-iperf": {
-        "repo": "https://github.com/Ysurac/openmptcprouter-feeds",
-        "branch": null,
-        "commit": "be8c1dbda40b5a44eebeb579012bbe5a290cd6ca",
-        "dirs": [
-          "luci-app-iperf"
         ]
       },
       "openwrt-iptvhelper": {
@@ -430,6 +414,14 @@
           "xray-plugin"
         ]
       },
+      "luci-app-passwall": {
+        "repo": "https://github.com/solarflows/openwrt-passwall",
+        "branch": "custom",
+        "commit": "8e33035dd7347a21892c595d2afcbfdc2ae364b8",
+        "dirs": [
+          "luci-app-passwall"
+        ]
+      },
       "pikpak-webdav": {
         "repo": "https://github.com/ykxVK8yL5L/pikpak-webdav",
         "branch": null,
@@ -493,17 +485,6 @@
         "commit": "3ad0ae006d3ec96f4753bd9f8dffc7a0e2cb6d34",
         "dirs": [
           "sms-tool"
-        ]
-      },
-      "shadow-tls": {
-        "repo": "https://github.com/fw876/helloworld",
-        "branch": null,
-        "commit": "4f44962619d7039bd2218d6c1bd6db14b9c354ff",
-        "dirs": [
-          "lua-neturl",
-          "luci-app-ssr-plus",
-          "redsocks2",
-          "shadow-tls"
         ]
       },
       "openwrt-subconverter": {
@@ -641,28 +622,47 @@
           "luci-app-pushbot"
         ]
       },
+      "luci-app-control-guest-wifi": {
+        "repo": "https://github.com/zxlhhyccc/bf-package-master",
+        "branch": null,
+        "commit": "f48ede3b04440048392ffe3ee7fd098e230bacd7",
+        "dirs": [
+          "luci-app-control-guest-wifi"
+        ]
+      },
+      "luci-app-iperf": {
+        "repo": "https://github.com/Ysurac/openmptcprouter-feeds",
+        "branch": null,
+        "commit": "95e9c892da190e8f96a0e7adc2788dde9a79e9d9",
+        "dirs": [
+          "luci-app-iperf"
+        ]
+      },
       "irqbalance": {
         "repo": "https://github.com/openwrt/packages",
         "branch": null,
-        "commit": "7e5bbc818d7d6e7a3f51c2a4e82b1477cd79f1de",
+        "commit": "e88d045196b978917662bfb82d853f7f8ff9acc6",
         "dirs": [
           "irqbalance"
-        ]
-      },
-      "luci-app-passwall": {
-        "repo": "https://github.com/solarflows/openwrt-passwall",
-        "branch": "custom",
-        "commit": "8e33035dd7347a21892c595d2afcbfdc2ae364b8",
-        "dirs": [
-          "luci-app-passwall"
         ]
       },
       "luci-app-passwall2": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
         "branch": null,
-        "commit": "b24099c6285144ab0d09e6d8f7696d61a911f790",
+        "commit": "e5da063cd6502ccbf17dd69db0f32bfb992d350c",
         "dirs": [
           "luci-app-passwall2"
+        ]
+      },
+      "shadow-tls": {
+        "repo": "https://github.com/fw876/helloworld",
+        "branch": null,
+        "commit": "3e29e74bea5145eb36058194156cc4eba3d18562",
+        "dirs": [
+          "lua-neturl",
+          "luci-app-ssr-plus",
+          "redsocks2",
+          "shadow-tls"
         ]
       }
     }
