@@ -85,14 +85,6 @@
           "smartdns"
         ]
       },
-      "luci-app-smartdns": {
-        "repo": "https://github.com/pymumu/luci-app-smartdns",
-        "branch": "master",
-        "commit": "84924acb190b1c4f5d79ed23884f12d76cd7a120",
-        "dirs": [
-          "luci-app-smartdns"
-        ]
-      },
       "luci-app-taskplan": {
         "repo": "https://github.com/sirpdboy/luci-app-taskplan",
         "branch": null,
@@ -125,6 +117,14 @@
           "luci-theme-argon"
         ]
       },
+      "luci-theme-aurora": {
+        "repo": "https://github.com/eamonxg/luci-theme-aurora",
+        "branch": null,
+        "commit": "d297158b006d2cbfb5b31dd04c1a67c6fa0667a4",
+        "dirs": [
+          "luci-theme-aurora"
+        ]
+      },
       "luci-app-aurora-config": {
         "repo": "https://github.com/eamonxg/luci-app-aurora-config",
         "branch": null,
@@ -145,17 +145,17 @@
       "luci-app-passwall2": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
         "branch": null,
-        "commit": "e5da063cd6502ccbf17dd69db0f32bfb992d350c",
+        "commit": "ca364e322c52f99135da03d5a255566d807aac3d",
         "dirs": [
           "luci-app-passwall2"
         ]
       },
-      "luci-theme-aurora": {
-        "repo": "https://github.com/eamonxg/luci-theme-aurora",
-        "branch": null,
-        "commit": "d297158b006d2cbfb5b31dd04c1a67c6fa0667a4",
+      "luci-app-smartdns": {
+        "repo": "https://github.com/pymumu/luci-app-smartdns",
+        "branch": "master",
+        "commit": "8eaf4222f041e6e5066eec21fe2b84289c42e4fa",
         "dirs": [
-          "luci-theme-aurora"
+          "luci-app-smartdns"
         ]
       }
     }
