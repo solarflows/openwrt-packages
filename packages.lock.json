@@ -188,6 +188,14 @@
           "luci-app-cloudflarespeedtest"
         ]
       },
+      "luci-app-control-guest-wifi": {
+        "repo": "https://github.com/zxlhhyccc/bf-package-master",
+        "branch": null,
+        "commit": "f48ede3b04440048392ffe3ee7fd098e230bacd7",
+        "dirs": [
+          "luci-app-control-guest-wifi"
+        ]
+      },
       "luci-app-dnsfilter": {
         "repo": "https://github.com/kiddin9/luci-app-dnsfilter",
         "branch": null,
@@ -256,6 +264,14 @@
         "dirs": [
           "koolproxy",
           "luci-app-ikoolproxy"
+        ]
+      },
+      "luci-app-iperf": {
+        "repo": "https://github.com/Ysurac/openmptcprouter-feeds",
+        "branch": null,
+        "commit": "95e9c892da190e8f96a0e7adc2788dde9a79e9d9",
+        "dirs": [
+          "luci-app-iperf"
         ]
       },
       "openwrt-iptvhelper": {
@@ -545,6 +561,17 @@
           "sms-tool"
         ]
       },
+      "shadow-tls": {
+        "repo": "https://github.com/fw876/helloworld",
+        "branch": null,
+        "commit": "3e29e74bea5145eb36058194156cc4eba3d18562",
+        "dirs": [
+          "lua-neturl",
+          "luci-app-ssr-plus",
+          "redsocks2",
+          "shadow-tls"
+        ]
+      },
       "openwrt-subconverter": {
         "repo": "https://github.com/WYC-2020/openwrt-subconverter",
         "branch": null,
@@ -640,26 +667,10 @@
           "xmurp-ua"
         ]
       },
-      "luci-app-control-guest-wifi": {
-        "repo": "https://github.com/zxlhhyccc/bf-package-master",
-        "branch": null,
-        "commit": "f48ede3b04440048392ffe3ee7fd098e230bacd7",
-        "dirs": [
-          "luci-app-control-guest-wifi"
-        ]
-      },
-      "luci-app-iperf": {
-        "repo": "https://github.com/Ysurac/openmptcprouter-feeds",
-        "branch": null,
-        "commit": "95e9c892da190e8f96a0e7adc2788dde9a79e9d9",
-        "dirs": [
-          "luci-app-iperf"
-        ]
-      },
       "irqbalance": {
         "repo": "https://github.com/openwrt/packages",
         "branch": null,
-        "commit": "e88d045196b978917662bfb82d853f7f8ff9acc6",
+        "commit": "52336aab4fe15139f90f136de9e1debe5df53ede",
         "dirs": [
           "irqbalance"
         ]
@@ -667,20 +678,9 @@
       "luci-app-passwall2": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
         "branch": null,
-        "commit": "e5da063cd6502ccbf17dd69db0f32bfb992d350c",
+        "commit": "ca364e322c52f99135da03d5a255566d807aac3d",
         "dirs": [
           "luci-app-passwall2"
-        ]
-      },
-      "shadow-tls": {
-        "repo": "https://github.com/fw876/helloworld",
-        "branch": null,
-        "commit": "3e29e74bea5145eb36058194156cc4eba3d18562",
-        "dirs": [
-          "lua-neturl",
-          "luci-app-ssr-plus",
-          "redsocks2",
-          "shadow-tls"
         ]
       }
     }
