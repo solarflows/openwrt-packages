@@ -127,14 +127,6 @@
           "smartdns"
         ]
       },
-      "luci-app-smartdns": {
-        "repo": "https://github.com/pymumu/luci-app-smartdns",
-        "branch": "master",
-        "commit": "84924acb190b1c4f5d79ed23884f12d76cd7a120",
-        "dirs": [
-          "luci-app-smartdns"
-        ]
-      },
       "luci-app-taskplan": {
         "repo": "https://github.com/sirpdboy/luci-app-taskplan",
         "branch": null,
@@ -151,6 +143,14 @@
           "luci-app-argon-config"
         ]
       },
+      "zerotier": {
+        "repo": "https://github.com/coolsnowwolf/packages",
+        "branch": null,
+        "commit": "c7d805936483bf951ca0a3b3cfbd8d7df13b9d40",
+        "dirs": [
+          "zerotier"
+        ]
+      },
       "luci-app-zerotier": {
         "repo": "https://github.com/zhengmz/luci-app-zerotier",
         "branch": null,
@@ -162,7 +162,7 @@
       "luci-app-passwall2": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
         "branch": null,
-        "commit": "e5da063cd6502ccbf17dd69db0f32bfb992d350c",
+        "commit": "ca364e322c52f99135da03d5a255566d807aac3d",
         "dirs": [
           "luci-app-passwall2"
         ]
@@ -170,17 +170,17 @@
       "tailscale": {
         "repo": "https://github.com/openwrt/packages/",
         "branch": null,
-        "commit": "e88d045196b978917662bfb82d853f7f8ff9acc6",
+        "commit": "52336aab4fe15139f90f136de9e1debe5df53ede",
         "dirs": [
           "tailscale"
         ]
       },
-      "zerotier": {
-        "repo": "https://github.com/coolsnowwolf/packages",
-        "branch": null,
-        "commit": "c7d805936483bf951ca0a3b3cfbd8d7df13b9d40",
+      "luci-app-smartdns": {
+        "repo": "https://github.com/pymumu/luci-app-smartdns",
+        "branch": "master",
+        "commit": "8eaf4222f041e6e5066eec21fe2b84289c42e4fa",
         "dirs": [
-          "zerotier"
+          "luci-app-smartdns"
         ]
       }
     }
