@@ -47,7 +47,7 @@
       "openwrt-passwall-packages": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
         "branch": null,
-        "commit": "3dbd5ed7947c55cd79f1f87324e1f90eedb6847d",
+        "commit": "8a9b42cafb12e6aea5df2d946cd04509628627ff",
         "dirs": [
           "chinadns-ng",
           "dns2socks",
@@ -79,7 +79,7 @@
       "luci-app-passwall2": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
         "branch": null,
-        "commit": "aff0772ad04259f6f3a7e9012740909d34bc8978",
+        "commit": "905408eab3130a5ef3e8f82d1234bf2c6855bb96",
         "dirs": [
           "luci-app-passwall2"
         ]
@@ -95,7 +95,7 @@
       "tailscale": {
         "repo": "https://github.com/openwrt/packages/",
         "branch": null,
-        "commit": "170d52703edf2c53406edd286eb26c37bf6afbbe",
+        "commit": "7d807fc388aaa7041d00b25effe7764bf0eb9148",
         "dirs": [
           "tailscale"
         ]
@@ -138,7 +138,7 @@
       "smartdns": {
         "repo": "https://github.com/pymumu/openwrt-smartdns",
         "branch": null,
-        "commit": "669a42fbcffed4ef58f49216124327ece471d696",
+        "commit": "07e664c6ab5f1472cda6083067c11ff3b969ca67",
         "dirs": [
           "smartdns"
         ]
@@ -170,7 +170,7 @@
       "zerotier": {
         "repo": "https://github.com/coolsnowwolf/packages",
         "branch": null,
-        "commit": "6f2277e95bbc3b6dbba351149762a9c9006688ab",
+        "commit": "5b07a68638bb403c2a82c0c1b4215268af13b661",
         "dirs": [
           "zerotier"
         ]
