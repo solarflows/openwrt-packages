@@ -31,7 +31,7 @@
       "openwrt-passwall-packages": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
         "branch": null,
-        "commit": "3dbd5ed7947c55cd79f1f87324e1f90eedb6847d",
+        "commit": "8a9b42cafb12e6aea5df2d946cd04509628627ff",
         "dirs": [
           "chinadns-ng",
           "dns2socks",
@@ -63,7 +63,7 @@
       "luci-app-passwall2": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
         "branch": null,
-        "commit": "aff0772ad04259f6f3a7e9012740909d34bc8978",
+        "commit": "905408eab3130a5ef3e8f82d1234bf2c6855bb96",
         "dirs": [
           "luci-app-passwall2"
         ]
@@ -88,7 +88,7 @@
       "smartdns": {
         "repo": "https://github.com/pymumu/openwrt-smartdns",
         "branch": null,
-        "commit": "669a42fbcffed4ef58f49216124327ece471d696",
+        "commit": "07e664c6ab5f1472cda6083067c11ff3b969ca67",
         "dirs": [
           "smartdns"
         ]
@@ -136,7 +136,7 @@
       "luci-theme-aurora": {
         "repo": "https://github.com/eamonxg/luci-theme-aurora",
         "branch": null,
-        "commit": "6b5d411e44a6c75a98d4d6ce88e7ed5e9c04ba9e",
+        "commit": "02aeaf3fb5d4a5a3f16398da0e4048b4d02a45c1",
         "dirs": [
           "luci-theme-aurora"
         ]
@@ -144,7 +144,7 @@
       "luci-app-aurora-config": {
         "repo": "https://github.com/eamonxg/luci-app-aurora-config",
         "branch": null,
-        "commit": "78b33322a5f85a0b27fb4a2fa3443c03552e2244",
+        "commit": "51f3c68ca6f6fba215932f3c2c3e6ad002f09245",
         "dirs": [
           "luci-app-aurora-config"
         ]
