@@ -44,30 +44,6 @@
           "mosdns"
         ]
       },
-      "openwrt-passwall-packages": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
-        "branch": null,
-        "commit": "8a9b42cafb12e6aea5df2d946cd04509628627ff",
-        "dirs": [
-          "chinadns-ng",
-          "dns2socks",
-          "geoview",
-          "hysteria",
-          "ipt2socks",
-          "microsocks",
-          "naiveproxy",
-          "shadow-tls",
-          "shadowsocks-rust",
-          "shadowsocksr-libev",
-          "simple-obfs",
-          "sing-box",
-          "tcping",
-          "v2ray-geodata",
-          "v2ray-plugin",
-          "xray-core",
-          "xray-plugin"
-        ]
-      },
       "luci-app-passwall": {
         "repo": "https://github.com/solarflows/openwrt-passwall",
         "branch": "custom",
@@ -76,38 +52,12 @@
           "luci-app-passwall"
         ]
       },
-      "luci-app-passwall2": {
-        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
-        "branch": null,
-        "commit": "905408eab3130a5ef3e8f82d1234bf2c6855bb96",
-        "dirs": [
-          "luci-app-passwall2"
-        ]
-      },
       "luci-app-wechatpush": {
         "repo": "https://github.com/tty228/luci-app-wechatpush",
         "branch": null,
         "commit": "e7d4d49b14f3755039cc236130afa7cfc65b1e09",
         "dirs": [
           "luci-app-wechatpush"
-        ]
-      },
-      "tailscale": {
-        "repo": "https://github.com/openwrt/packages/",
-        "branch": null,
-        "commit": "7d807fc388aaa7041d00b25effe7764bf0eb9148",
-        "dirs": [
-          "tailscale"
-        ]
-      },
-      "wrtbwmon": {
-        "repo": "https://github.com/padavanonly/immortalwrt-mt798x-24.10",
-        "branch": null,
-        "commit": "c377f2a9263b499a6656a290481e19a9824629ea",
-        "dirs": [
-          "luci-app-mwan3helper-chinaroute",
-          "luci-app-wrtbwmon",
-          "wrtbwmon"
         ]
       },
       "arp-scan": {
@@ -167,20 +117,65 @@
           "luci-app-argon-config"
         ]
       },
-      "zerotier": {
-        "repo": "https://github.com/coolsnowwolf/packages",
-        "branch": null,
-        "commit": "5b07a68638bb403c2a82c0c1b4215268af13b661",
-        "dirs": [
-          "zerotier"
-        ]
-      },
       "luci-app-zerotier": {
         "repo": "https://github.com/zhengmz/luci-app-zerotier",
         "branch": null,
         "commit": "e35ead533d78f58203126693accd04f0d83c7f4b",
         "dirs": [
           "luci-app-zerotier"
+        ]
+      },
+      "openwrt-passwall-packages": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
+        "branch": null,
+        "commit": "aded6cedbc1bf65d9b2010d23615054388d98bb7",
+        "dirs": [
+          "chinadns-ng",
+          "dns2socks",
+          "geoview",
+          "hysteria",
+          "ipt2socks",
+          "microsocks",
+          "naiveproxy",
+          "shadow-tls",
+          "shadowsocks-rust",
+          "shadowsocksr-libev",
+          "simple-obfs",
+          "sing-box",
+          "tcping",
+          "v2ray-geodata",
+          "v2ray-plugin",
+          "xray-core",
+          "xray-plugin"
+        ]
+      },
+      "luci-app-passwall2": {
+        "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+        "branch": null,
+        "commit": "41e7259ea87a611a2e48dbf4cc658c31c5ccdd6c",
+        "dirs": [
+          "luci-app-passwall2"
+        ]
+      },
+      "tailscale": {
+        "repo": "https://github.com/openwrt/packages/",
+        "branch": null,
+        "commit": "6aa6309da2d1174e11a4c49518189af3611ff2ee",
+        "dirs": [
+          "tailscale"
+        ]
+      },
+      "wrtbwmon": {
+        "repo": "https://github.com/padavanonly/immortalwrt-mt798x-24.10",
+        "branch": null,
+        "commit": "4c626177c0c5c03e1a3750098909599a2f8d7b80"
+      },
+      "zerotier": {
+        "repo": "https://github.com/coolsnowwolf/packages",
+        "branch": null,
+        "commit": "7dae8243ce1eb865dd02cbf1fdb08aa74cb41a41",
+        "dirs": [
+          "zerotier"
         ]
       }
     }
