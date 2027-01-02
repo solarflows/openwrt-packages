@@ -239,7 +239,7 @@
       "irqbalance": {
         "repo": "https://github.com/openwrt/packages",
         "branch": null,
-        "commit": "170d52703edf2c53406edd286eb26c37bf6afbbe",
+        "commit": "7d807fc388aaa7041d00b25effe7764bf0eb9148",
         "dirs": [
           "irqbalance"
         ]
@@ -418,7 +418,7 @@
       "openwrt-passwall-packages": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall-packages",
         "branch": null,
-        "commit": "3dbd5ed7947c55cd79f1f87324e1f90eedb6847d",
+        "commit": "8a9b42cafb12e6aea5df2d946cd04509628627ff",
         "dirs": [
           "chinadns-ng",
           "dns2socks",
@@ -427,10 +427,12 @@
           "ipt2socks",
           "microsocks",
           "naiveproxy",
+          "shadow-tls",
           "shadowsocks-rust",
           "shadowsocksr-libev",
           "simple-obfs",
           "sing-box",
+          "smartdns",
           "tcping",
           "v2ray-geodata",
           "v2ray-plugin",
@@ -449,7 +451,7 @@
       "luci-app-passwall2": {
         "repo": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
         "branch": null,
-        "commit": "aff0772ad04259f6f3a7e9012740909d34bc8978",
+        "commit": "905408eab3130a5ef3e8f82d1234bf2c6855bb96",
         "dirs": [
           "luci-app-passwall2"
         ]
@@ -517,6 +519,17 @@
         "commit": "3ad0ae006d3ec96f4753bd9f8dffc7a0e2cb6d34",
         "dirs": [
           "sms-tool"
+        ]
+      },
+      "shadow-tls": {
+        "repo": "https://github.com/fw876/helloworld",
+        "branch": null,
+        "commit": "a7a1c268780f5214fb50875ad313ac4c810833f9",
+        "dirs": [
+          "lua-neturl",
+          "luci-app-ssr-plus",
+          "redsocks2",
+          "shadow-tls"
         ]
       },
       "openwrt-subconverter": {
@@ -652,17 +665,6 @@
         "commit": "8c07230988eb85f373e35313a2f194e7862f233a",
         "dirs": [
           "luci-app-pushbot"
-        ]
-      },
-      "shadow-tls": {
-        "repo": "https://github.com/fw876/helloworld",
-        "branch": null,
-        "commit": "a7a1c268780f5214fb50875ad313ac4c810833f9",
-        "dirs": [
-          "lua-neturl",
-          "luci-app-ssr-plus",
-          "redsocks2",
-          "shadow-tls"
         ]
       }
     }
